@@ -1,0 +1,15 @@
+# Downloaded input data: tool "1 Download Data" fetches it again (about 125 MB)
+data/
+
+# Geodatabase that tool "2 Analyze Tornado Exposure" rebuilds on every run (about 90 MB)
+output/*.gdb/
+
+# Files that ArcGIS Pro and Python write by themselves
+*.pyt.xml
+*.lock
+__pycache__/
+.ipynb_checkpoints/
+.backups/
+Index/
+ImportLog/
+GpMessages/

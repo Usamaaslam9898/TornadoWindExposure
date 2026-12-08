@@ -1,0 +1,10 @@
+# Keep the ArcGIS project, the shapefiles and the exported maps byte for byte (no line-ending changes)
+*.aprx binary
+*.shp binary
+*.shx binary
+*.dbf binary
+*.sbn binary
+*.sbx binary
+*.pdf binary
+*.png binary
+*.jpg binary

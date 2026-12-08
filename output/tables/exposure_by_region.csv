@@ -1,0 +1,5 @@
+region,turbines,capacity_mw,share_of_capacity_pct,ef2plus_tornadoes,area_strike_probability_per_year,mean_turbine_strike_probability_per_year,expected_turbine_strikes_per_decade,expected_mw_in_swaths_per_decade,share_of_expected_mw_pct,farm_chance_25yr_capacity_weighted_pct
+Tornado Alley,39728,88162.2,55.31,1257,0.0002786061591445244,0.0003110198525431608,123.562,273.89,75.86,13.37
+Midwest,12264,25244.9,15.84,893,0.000226926922154219,0.0002701082770941672,33.126,69.93,19.37,14.16
+Rest of U.S.,25263,45637.8,28.63,910,4.408787936770205e-05,2.8480818659295053e-05,7.195,13.6,3.77,1.93
+Dixie Alley,119,355.6,0.22,1435,0.0009408372491652989,0.0009817319776092377,1.168,3.65,1.01,23.55

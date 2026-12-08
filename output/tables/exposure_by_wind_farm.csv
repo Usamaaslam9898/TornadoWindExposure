@@ -1,0 +1,1743 @@
+wind_farm,state,region,turbines,capacity_mw,newest_turbine_year,strikes_per_year,chance_25yr_pct,times_one_turbine
+Wagon Wheel Wind,OK,Tornado Alley,162,550.8,2025,0.030135,52.92,33.6
+Traverse Wind,OK,Tornado Alley,299,837.2,2022,0.029903,52.65,43.2
+Orient 2019,IA,Tornado Alley,190,392.2,2019,0.023826,44.88,41.8
+Flat Ridge 2,KS,Tornado Alley,261,417.6,2012,0.021368,41.39,28.9
+Rush Springs Wind Energy Center,OK,Tornado Alley,119,246.9,2016,0.021284,41.26,25.2
+High Banks Wind Project,KS,Tornado Alley,233,643.4,2023,0.021097,40.99,41.9
+Thunder Ranch,OK,Tornado Alley,120,297.8,2017,0.021065,40.94,26.5
+Willow Creek Wind (OK),OK,Tornado Alley,78,218.4,2025,0.019252,38.2,21.5
+Pratt Wind Energy Center,KS,Tornado Alley,106,243.8,2018,0.018703,37.35,21.7
+Arbor Hill,IA,Tornado Alley,125,250.0,2018,0.018368,36.82,32.0
+Rolling Hills,IA,Tornado Alley,259,600.0,2011,0.018058,36.33,42.4
+Red Dirt,OK,Tornado Alley,95,299.2,2017,0.017123,34.82,22.2
+Armadillo Flats,OK,Tornado Alley,104,208.4,2018,0.016923,34.5,19.2
+Lincoln Land,IL,Midwest,107,301.7,2021,0.01689,34.44,37.0
+Maverick Wind,OK,Tornado Alley,103,287.9,2021,0.016606,33.98,19.7
+High Prairie,MO,Midwest,175,400.0,2020,0.01651,33.82,68.5
+Neosho Ridge,KS,Tornado Alley,138,298.8,2021,0.016194,33.29,30.3
+Canadian Hills,OK,Tornado Alley,135,298.4,2012,0.016077,33.1,19.9
+Caddo,OK,Tornado Alley,110,310.2,2021,0.016071,33.09,20.9
+Kingman Wind Energy Center,KS,Tornado Alley,120,206.6,2016,0.015955,32.89,21.3
+Iron Star,KS,Tornado Alley,62,297.6,2021,0.015361,31.89,19.0
+Kingfisher Wind,OK,Tornado Alley,147,294.0,2016,0.015355,31.88,20.1
+Ida Grove,IA,Tornado Alley,134,301.1,2016,0.015323,31.82,26.8
+Blooming Grove,IL,Midwest,94,260.9,2020,0.015148,31.53,39.0
+Heartland Divide Wind II,IA,Tornado Alley,72,199.4,2022,0.015,31.27,23.2
+Minco IV,OK,Tornado Alley,61,129.7,2018,0.014942,31.17,18.0
+Skeleton Creek,OK,Tornado Alley,90,248.6,2020,0.01469,30.74,16.6
+Chisholm View,OK,Tornado Alley,140,235.2,2012,0.014232,29.94,17.5
+Beaver Creek II,IA,Tornado Alley,85,170.0,2018,0.013806,29.19,24.8
+King Plains,OK,Tornado Alley,88,248.2,2020,0.013723,29.04,17.3
+Jordan Creek,IN,Midwest,146,390.6,2020,0.013697,28.99,45.0
+North English,IA,Tornado Alley,100,200.0,2018,0.013697,28.99,30.8
+Radford's Run,IL,Midwest,139,305.8,2017,0.013594,28.81,33.8
+Bishop Hill I,IL,Midwest,133,211.4,2012,0.013465,28.58,33.5
+Post Rock,KS,Tornado Alley,134,201.0,2012,0.013465,28.58,20.8
+Mammoth Plains,OK,Tornado Alley,117,198.9,2014,0.013323,28.33,20.1
+Buckeye,KS,Tornado Alley,112,200.5,2015,0.013103,27.93,19.7
+Story II (aka Garden Wind),IA,Tornado Alley,100,150.0,2009,0.01271,27.22,24.0
+Seven Cowboy,OK,Tornado Alley,107,301.7,2023,0.012587,27.0,20.0
+Cimarron Bend III,KS,Tornado Alley,74,198.8,2020,0.012523,26.88,18.1
+Lundgren Repowering,IA,Tornado Alley,107,331.7,2025,0.012484,26.81,22.5
+California Ridge,IL,Midwest,134,217.1,2012,0.012458,26.76,35.7
+Ninnescah,KS,Tornado Alley,121,208.3,2016,0.012361,26.58,16.5
+Cimarron Bend I,KS,Tornado Alley,99,198.0,2016,0.012348,26.56,17.9
+Diamond Spring,OK,Tornado Alley,112,303.5,2020,0.012303,26.48,14.4
+Crossover Wind,AR,Dixie Alley,32,144.0,2025,0.012245,26.37,11.4
+White Cloud,MO,Midwest,89,236.5,2020,0.012213,26.31,26.0
+Camp Grove,IL,Midwest,100,150.0,2007,0.012168,26.23,34.0
+Outlaw,MO,Midwest,91,298.6,2021,0.012155,26.2,21.2
+Top Hat Wind,IL,Midwest,60,204.0,2025,0.012116,26.13,30.1
+Ida Grove II,IA,Tornado Alley,81,202.4,2019,0.01209,26.09,21.7
+Twin Groves I,IL,Midwest,121,199.7,2007,0.012077,26.06,30.4
+Rock Creek,MO,Midwest,150,300.0,2017,0.012039,25.99,21.0
+Cimarron Bend II,KS,Tornado Alley,101,202.0,2017,0.011865,25.67,17.2
+HillTopper,IL,Midwest,74,185.0,2018,0.011774,25.5,29.3
+Prairie,IA,Tornado Alley,82,164.0,2017,0.011761,25.47,25.2
+Cedar Bluff,KS,Tornado Alley,111,198.7,2015,0.011742,25.44,14.4
+Story County,IA,Tornado Alley,100,150.0,2008,0.011729,25.41,22.1
+Soldier Creek Wind Energy Center,KS,Tornado Alley,120,301.0,2020,0.011606,25.19,30.3
+Victory(Carroll),IA,Tornado Alley,66,104.2,2017,0.011606,25.19,20.2
+Western Plains,KS,Tornado Alley,122,280.6,2017,0.011606,25.19,14.1
+Walnut Wind Project,IA,Tornado Alley,102,165.2,2008,0.011574,25.13,17.9
+Headwaters,IN,Midwest,100,200.0,2014,0.011542,25.06,43.5
+Crossroads,OK,Tornado Alley,98,227.5,2012,0.011484,24.96,17.2
+Eclipse,IA,Tornado Alley,87,207.1,2012,0.011471,24.93,18.0
+Prosperity Wind (Goose Creek),IL,Midwest,50,300.0,2025,0.011406,24.81,28.1
+Irish Creek Wind,KS,Tornado Alley,108,299.4,2021,0.011355,24.71,24.4
+Sapphire Sky Wind Energy Center,IL,Midwest,64,259.8,2023,0.011342,24.69,28.0
+Beaver Creek,IA,Tornado Alley,85,170.0,2017,0.011303,24.62,20.4
+Origin,OK,Tornado Alley,75,150.0,2014,0.011194,24.41,13.9
+Milligan 1,NE,Tornado Alley,98,297.2,2021,0.011168,24.36,19.6
+Delta Wind Project,MS,Dixie Alley,41,184.5,2024,0.011084,24.2,10.2
+Tenaska Clear Creek Energy Center,MO,Midwest,111,242.0,2020,0.010994,24.03,21.1
+Carroll,IA,Tornado Alley,100,159.1,2008,0.010974,23.99,19.2
+Adair,IA,Tornado Alley,76,174.8,2008,0.01091,23.87,17.1
+Orient I,IA,Tornado Alley,50,100.0,2018,0.010871,23.8,19.1
+unknown Carroll County,AR,Dixie Alley,30,0.0,2026,0.010865,23.79,10.2
+Minco III,OK,Tornado Alley,63,115.8,2012,0.010832,23.72,13.0
+Minco Wind,OK,Tornado Alley,62,99.2,2010,0.010806,23.67,12.9
+Richland,IA,Tornado Alley,52,128.4,2020,0.010806,23.67,18.9
+Seiling,OK,Tornado Alley,117,198.9,2014,0.010735,23.54,16.4
+Minco II,OK,Tornado Alley,63,100.8,2011,0.010535,23.16,12.6
+Kings Point,MO,Midwest,69,149.4,2021,0.01051,23.11,16.8
+Balko Wind,OK,Tornado Alley,162,299.7,2015,0.010419,22.93,26.4
+Osborn,MO,Midwest,97,200.9,2016,0.010381,22.86,40.4
+Ponderosa,OK,Tornado Alley,100,203.6,2020,0.010374,22.85,22.8
+Walnut Ridge,IL,Midwest,106,212.0,2018,0.010355,22.81,32.5
+Wildcat I,IN,Midwest,125,200.0,2012,0.010348,22.8,36.3
+Fowler Ridge I,IN,Midwest,222,392.9,2009,0.010206,22.52,34.0
+Ironwood I,KS,Tornado Alley,73,167.9,2012,0.0102,22.51,12.5
+unknown Custer County,OK,Tornado Alley,54,0.0,2023,0.010181,22.47,16.2
+Intrepid,IA,Tornado Alley,107,160.5,2017,0.010103,22.32,17.7
+Shenandoah Hills Wind,IA,Tornado Alley,54,214.8,2025,0.01009,22.3,17.5
+Blue Creek,OH,Midwest,152,304.0,2012,0.010019,22.16,34.5
+White Rock East,OK,Tornado Alley,33,198.0,2024,0.009968,22.06,13.0
+North English II,IA,Tornado Alley,70,140.0,2019,0.009961,22.04,22.4
+Frontier II,OK,Tornado Alley,74,355.2,2021,0.009884,21.89,17.9
+Great Western,OK,Tornado Alley,93,225.0,2016,0.009877,21.88,27.5
+Twin Groves II,IL,Midwest,119,196.3,2008,0.009871,21.87,25.0
+Boiling Springs,OK,Tornado Alley,60,148.4,2020,0.009865,21.86,13.0
+25 Mile Creek,OK,Tornado Alley,60,250.0,2022,0.0098,21.73,14.9
+Miami,TX,Tornado Alley,156,288.6,2014,0.009781,21.69,31.5
+Kay Wind,OK,Tornado Alley,130,299.0,2015,0.009774,21.68,18.6
+Grandview I,TX,Tornado Alley,118,211.2,2014,0.009639,21.41,33.6
+Great Pathfinder Wind,IA,Tornado Alley,62,210.8,2023,0.009606,21.35,17.4
+Redbed Plains,OK,Tornado Alley,48,99.1,2017,0.0096,21.34,11.5
+Rail Splitter,IL,Midwest,67,100.5,2009,0.009581,21.3,23.2
+Cayuga Ridge,IL,Midwest,150,300.0,2010,0.00951,21.16,30.8
+unknown Woodford County,IL,Midwest,64,0.0,2025,0.009439,21.02,26.3
+Highland I,IA,Tornado Alley,211,495.0,2015,0.009342,20.83,28.7
+English Farms,IA,Tornado Alley,69,170.3,2019,0.00931,20.76,20.9
+Rocky Ridge I,OK,Tornado Alley,93,148.8,2012,0.009245,20.64,15.0
+North Fork Ridge,MO,Midwest,69,149.4,2020,0.009213,20.57,16.2
+Weatherford Wind Energy Center,OK,Tornado Alley,70,112.0,2005,0.009213,20.57,13.7
+Rockhaven Wind Project,OK,Tornado Alley,48,136.0,2021,0.009174,20.5,12.4
+Breckinridge,OK,Tornado Alley,57,96.9,2015,0.009103,20.35,10.8
+Bloom,KS,Tornado Alley,54,178.2,2017,0.008981,20.11,11.7
+Pioneer Trail,IL,Midwest,94,150.4,2011,0.008974,20.1,24.8
+Cardinal Point,IL,Midwest,60,150.0,2020,0.008961,20.07,25.5
+Minonk,IL,Midwest,100,200.0,2012,0.008871,19.89,24.7
+Whispering Willow I,IA,Tornado Alley,121,199.7,2009,0.008839,19.83,20.9
+Wild Plains Wind,KS,Tornado Alley,109,307.2,2025,0.008839,19.83,16.7
+Drift Sand,OK,Tornado Alley,54,108.0,2016,0.008832,19.81,10.4
+Farmers City,MO,Midwest,73,146.0,2009,0.008826,19.8,15.3
+Bishop Hill II,IL,Midwest,50,81.0,2012,0.008774,19.7,23.1
+Meadow Lake,IN,Midwest,121,199.7,2009,0.008768,19.68,29.1
+Slate Creek,KS,Tornado Alley,75,150.0,2015,0.008716,19.58,16.8
+Sundance Wind,OK,Tornado Alley,43,121.3,2021,0.008684,19.51,9.6
+Flat Ridge 3,KS,Tornado Alley,62,128.0,2021,0.008658,19.46,11.6
+Spearville 3,KS,Tornado Alley,63,100.8,2012,0.008652,19.45,10.7
+Buffalo Dunes,KS,Tornado Alley,135,249.8,2013,0.008645,19.44,21.0
+Morning Light,IA,Tornado Alley,45,112.4,2012,0.008645,19.44,13.6
+Seiling 2,OK,Tornado Alley,59,100.3,2014,0.008632,19.41,13.2
+Rattlesnake Creek,NE,Tornado Alley,101,318.1,2018,0.008594,19.33,25.1
+Southern Hills Expansion,IA,Tornado Alley,27,114.0,2021,0.008529,19.2,15.0
+Elk City II,OK,Tornado Alley,66,101.2,2010,0.00849,19.12,17.8
+Lee/DeKalb,IL,Midwest,145,217.5,2009,0.008484,19.11,34.2
+Bright Stalk,IL,Midwest,57,205.2,2019,0.008458,19.06,21.8
+Jayhawk,KS,Tornado Alley,70,197.4,2021,0.008432,19.01,18.2
+Hancock County Wind Farm,IA,Tornado Alley,148,100.0,2002,0.008387,18.92,23.1
+Shooting Star,KS,Tornado Alley,65,104.0,2012,0.008329,18.8,10.2
+Cimarron I,KS,Tornado Alley,72,165.6,2012,0.008316,18.77,10.4
+Flat Ridge 2 Expansion,KS,Tornado Alley,32,51.2,2012,0.008303,18.75,11.3
+Palo Duro,TX,Tornado Alley,147,249.9,2014,0.008284,18.71,28.3
+Indiana Crossroads,IN,Midwest,71,298.2,2021,0.008277,18.69,27.3
+White Oak,IL,Midwest,100,150.0,2011,0.008271,18.68,20.3
+Prairie Breeze,NE,Tornado Alley,118,200.6,2014,0.008226,18.59,34.2
+Golden Plains,IA,Tornado Alley,82,199.8,2020,0.008219,18.57,24.8
+Heartland Divide,IA,Tornado Alley,36,86.8,2018,0.008206,18.55,12.9
+Adams,IA,Tornado Alley,64,154.3,2016,0.0082,18.54,14.6
+Arbuckle Mountain,OK,Tornado Alley,50,100.0,2015,0.008187,18.51,11.5
+Pontotoc Wind,OK,Tornado Alley,33,0.0,2026,0.008148,18.43,9.3
+Storm Lake I,IA,Tornado Alley,146,109.5,1999,0.008135,18.4,23.9
+Blackstone (Top Crop) II,IL,Midwest,132,198.0,2010,0.008084,18.3,26.3
+unknown Kit Carson County,CO,Rest of U.S.,325,0.0,2026,0.008084,18.3,92.5
+Palo Alto,IA,Tornado Alley,125,250.0,2019,0.008077,18.29,21.5
+Ensign,KS,Tornado Alley,43,98.9,2012,0.008052,18.23,10.0
+Diamond Trail,IA,Tornado Alley,46,168.8,2020,0.008045,18.22,19.0
+Diamond Vista,KS,Tornado Alley,95,299.2,2018,0.007974,18.07,23.6
+Sugar Creek,IL,Midwest,57,202.0,2020,0.007903,17.93,19.0
+Big Sky Wind,IL,Midwest,114,250.3,2011,0.007865,17.85,25.2
+Salt Creek Wind I,IA,Tornado Alley,60,168.0,2025,0.007832,17.78,22.6
+Alta Farms II,IL,Midwest,50,200.5,2023,0.007761,17.64,19.3
+Plymouth Wind,IA,Tornado Alley,73,202.2,2021,0.007761,17.64,21.7
+Persimmon Creek I,OK,Tornado Alley,80,198.6,2018,0.00769,17.49,21.4
+Southern Hills,IA,Tornado Alley,36,131.3,2020,0.007684,17.48,13.5
+Great Prairie Wind 3,TX,Tornado Alley,107,301.7,2022,0.007658,17.42,32.8
+Horizon Hill Wind,OK,Tornado Alley,34,201.6,2024,0.007645,17.4,8.7
+Franklin County,IA,Tornado Alley,60,99.0,2012,0.007613,17.33,17.3
+Upland Prairie,IA,Tornado Alley,121,299.3,2019,0.007535,17.17,23.8
+Little Blue Wind,NE,Tornado Alley,86,221.2,2021,0.007516,17.13,15.2
+Grant Plains,OK,Tornado Alley,64,147.2,2016,0.007477,17.05,11.1
+Grant Wind,OK,Tornado Alley,66,151.8,2016,0.007465,17.02,10.3
+Rock Falls,OK,Tornado Alley,60,154.6,2017,0.007452,17.0,14.4
+Thunderhead Wind,NE,Tornado Alley,108,299.4,2022,0.007419,16.93,30.8
+Kelly Creek,IL,Midwest,92,184.0,2016,0.007406,16.9,21.9
+Cimarron II,KS,Tornado Alley,57,131.1,2012,0.0074,16.89,10.6
+Glass Sands Wind Facility,OK,Tornado Alley,28,118.1,2021,0.007368,16.82,8.6
+"Vienna I, II Repowering",IA,Tornado Alley,60,186.0,2024,0.007361,16.81,17.4
+unknown LaSalle County,IL,Midwest,46,0.0,2023,0.007355,16.8,20.6
+Macksburg,IA,Tornado Alley,51,119.6,2014,0.007297,16.67,12.8
+Century,IA,Tornado Alley,100,150.0,2017,0.007213,16.5,16.4
+Great Prairie Wind 1,TX,Tornado Alley,128,361.0,2022,0.007206,16.49,31.1
+unknown Garfield County,OK,Tornado Alley,22,43.2,2018,0.0072,16.47,8.2
+Settler's Trail,IL,Midwest,94,150.4,2011,0.007181,16.43,23.9
+Arbor Hill 2019,IA,Tornado Alley,17,61.4,2020,0.007168,16.41,11.9
+Contrail,IA,Tornado Alley,41,112.4,2020,0.007148,16.37,14.6
+Grandview II (Colbeck's Corner),TX,Tornado Alley,112,200.5,2016,0.007097,16.26,24.7
+Bishop Hill III,IL,Midwest,53,132.1,2018,0.00709,16.24,17.5
+Blue Canyon V,OK,Tornado Alley,66,99.0,2009,0.007084,16.23,11.2
+Taloga,OK,Tornado Alley,54,129.6,2011,0.007077,16.22,11.0
+Ford Ridge,IL,Midwest,43,120.4,2022,0.007065,16.19,18.3
+Flat Ridge 4,KS,Tornado Alley,30,135.0,2025,0.007039,16.14,9.7
+unknown Macoupin County,IL,Midwest,28,0.0,2025,0.007,16.05,15.8
+Green River,IL,Midwest,74,194.2,2019,0.006994,16.04,22.4
+Plum Creek,NE,Tornado Alley,82,231.2,2020,0.006981,16.01,19.4
+unknown Blackford County,IN,Midwest,66,0.0,,0.006961,15.97,23.8
+Glacier Sands,IL,Midwest,43,184.9,2021,0.006955,15.96,16.7
+Solomon Forks,KS,Tornado Alley,105,275.6,2019,0.006955,15.96,29.6
+Cheyenne Ridge,CO,Rest of U.S.,228,496.4,2020,0.006916,15.88,72.1
+Gray County Wind Farm Montezuma),KS,Tornado Alley,170,112.2,2001,0.006916,15.88,11.1
+Moraine Sands Wind,IL,Midwest,38,171.0,2023,0.006858,15.76,16.4
+Centennial Wind Farm,OK,Tornado Alley,80,120.0,2007,0.006819,15.67,9.0
+Hubbard,TX,Tornado Alley,108,301.4,2021,0.006819,15.67,37.7
+Flat Ridge Wind Farm,KS,Tornado Alley,40,91.0,2009,0.006774,15.58,9.0
+Great Prairie Wind 2,TX,Tornado Alley,75,211.5,2022,0.006755,15.54,29.1
+Freeborn Wind Energy,MN,Midwest,100,218.6,2021,0.006697,15.42,24.5
+Smoky Hills II,KS,Tornado Alley,99,153.5,2008,0.00669,15.4,10.4
+Flat Ridge 5,KS,Tornado Alley,34,153.0,2025,0.006684,15.39,9.2
+Fowler Ridge II,IN,Midwest,133,199.5,2009,0.006684,15.39,22.3
+Pomeroy I,IA,Tornado Alley,82,126.5,2007,0.006652,15.32,15.2
+unknown Woods County,OK,Tornado Alley,29,80.3,2021,0.006652,15.32,7.4
+Whispering Willow North,IA,Tornado Alley,81,201.3,2020,0.006626,15.27,15.7
+Panhandle Wind 1,TX,Tornado Alley,118,218.3,2014,0.006587,15.18,25.8
+Kossuth,IA,Tornado Alley,56,152.2,2020,0.006555,15.11,16.0
+Hale Wind,TX,Tornado Alley,239,478.0,2019,0.006484,14.96,35.2
+Wellsburg,IA,Tornado Alley,60,140.8,2014,0.006426,14.84,14.7
+Providence Heights,IL,Midwest,36,72.0,2008,0.006394,14.77,17.8
+Crystal Lake II,IA,Tornado Alley,80,198.8,2009,0.006374,14.73,19.5
+Osage Wind,OK,Tornado Alley,84,150.4,2015,0.006374,14.73,11.5
+Route 66,TX,Tornado Alley,75,150.0,2015,0.006355,14.69,25.8
+Upstream,NE,Tornado Alley,81,202.5,2018,0.006303,14.58,26.2
+Bluff Point,IN,Midwest,56,117.6,2017,0.006271,14.51,23.2
+New Harvest,IA,Tornado Alley,50,100.0,2012,0.006258,14.48,11.3
+Smoky Hills,KS,Tornado Alley,56,102.2,2008,0.006258,14.48,9.9
+OK Wind Energy Center (mooreland),OK,Tornado Alley,68,102.0,2003,0.006252,14.47,8.3
+Lost Creek Ridge Wind Farm,MO,Midwest,100,150.0,2010,0.006239,14.44,16.2
+Headwaters II,IN,Midwest,44,178.8,2021,0.006232,14.43,23.6
+Diamond Trail Expansion,IA,Tornado Alley,31,83.7,2020,0.006213,14.39,14.5
+Frontier I,OK,Tornado Alley,61,199.8,2016,0.006174,14.3,11.4
+Cottonwood Wind,NE,Tornado Alley,40,90.0,2017,0.006161,14.28,12.5
+Storm Lake II,IA,Tornado Alley,107,80.2,1999,0.006135,14.22,18.0
+Waverly,KS,Tornado Alley,97,200.5,2015,0.006129,14.21,29.6
+Keenan II,OK,Tornado Alley,66,151.8,2010,0.006097,14.14,17.0
+Laurel,IA,Tornado Alley,52,123.3,2011,0.006084,14.11,14.1
+Meadow Lake III,IN,Midwest,69,103.5,2010,0.006032,14.0,20.3
+Pilot Hill,IL,Midwest,103,175.1,2015,0.006019,13.97,17.8
+Glaciers Edge,IA,Tornado Alley,82,212.0,2019,0.005987,13.9,18.1
+Wake,TX,Tornado Alley,150,257.2,2016,0.005974,13.87,30.9
+Crystal Lake I,IA,Tornado Alley,100,150.0,2008,0.005968,13.86,18.0
+Chisholm View II,OK,Tornado Alley,27,64.8,2016,0.005916,13.75,7.2
+Spearville,KS,Tornado Alley,67,100.5,2006,0.00591,13.73,7.2
+Goodland I,IN,Midwest,87,130.5,2008,0.005858,13.62,19.5
+Sac County Wind (Richland Wind),IA,Tornado Alley,29,72.9,2021,0.005852,13.61,10.2
+Wildcat Creek (Cooke Wind Farm),TX,Tornado Alley,52,180.1,2021,0.005852,13.61,17.9
+Haystack,NE,Tornado Alley,51,255.0,2022,0.005839,13.58,18.1
+Sholes,NE,Tornado Alley,71,160.0,2019,0.005819,13.54,22.2
+Broadlands,IL,Midwest,48,199.8,2020,0.005806,13.51,16.3
+Pleasant Valley,MN,Midwest,100,200.0,2015,0.005787,13.47,23.2
+Prairie Hill,TX,Tornado Alley,100,300.0,2020,0.005729,13.34,32.5
+Ponderosa II,OK,Tornado Alley,36,100.8,2024,0.005671,13.22,14.5
+Bluestem,OK,Tornado Alley,60,198.0,2016,0.005658,13.19,12.5
+Prairie Queen,KS,Tornado Alley,59,199.3,2019,0.005658,13.19,15.2
+Limestone Wind,TX,Tornado Alley,86,292.4,2022,0.005619,13.11,29.5
+Crescent Wind,MI,Midwest,60,166.1,2021,0.005613,13.09,29.7
+Grande Prairie,NE,Tornado Alley,200,400.0,2016,0.0056,13.06,47.1
+Timber Road IV,OH,Midwest,31,126.0,2020,0.005594,13.05,19.3
+Blue Canyon VI,OK,Tornado Alley,55,99.0,2011,0.005587,13.04,7.5
+Pocahontas Prairie,IA,Tornado Alley,40,83.2,2012,0.005587,13.04,12.7
+Carpenter Wind Farm,IN,Midwest,44,198.0,2025,0.005568,12.99,18.4
+Timber Road II,OH,Midwest,55,99.0,2011,0.005497,12.84,18.9
+Hoopeston Wind,IL,Midwest,49,98.0,2015,0.005458,12.76,15.1
+Big Smile Wind Farm at Dempsey Ridge,OK,Tornado Alley,66,132.0,2012,0.005445,12.73,14.7
+Alexander,KS,Tornado Alley,21,48.3,2015,0.0054,12.63,6.3
+Inertia Wind Project,TX,Tornado Alley,108,301.3,2023,0.005348,12.52,37.0
+Meadow Lake VI,IN,Midwest,61,200.4,2018,0.005342,12.5,17.6
+Scioto Ridge,OH,Midwest,75,245.4,2021,0.005342,12.5,22.3
+O'Brien,IA,Tornado Alley,104,250.3,2016,0.00529,12.39,16.3
+unknown Hill County,TX,Tornado Alley,97,0.0,2026,0.00529,12.39,27.5
+Red Hills,OK,Tornado Alley,82,123.0,2008,0.005284,12.37,10.1
+Shady Oaks,IL,Midwest,71,109.5,2012,0.005239,12.28,19.1
+Electra Wind,TX,Tornado Alley,100,230.0,2016,0.005213,12.22,21.4
+Bennington,IL,Midwest,33,93.1,2021,0.0052,12.19,14.5
+Blue Canyon II,OK,Tornado Alley,82,162.0,2005,0.005181,12.15,9.7
+Peetz Table,CO,Rest of U.S.,267,413.8,2007,0.005123,12.02,47.3
+Ashtabula Wind Center,ND,Rest of U.S.,131,196.5,2008,0.005116,12.01,31.2
+South Plains II,TX,Tornado Alley,91,300.3,2016,0.005116,12.01,26.0
+Tyler Bluff,TX,Tornado Alley,52,125.6,2016,0.005097,11.96,15.6
+Caney River,KS,Tornado Alley,111,199.8,2011,0.00509,11.95,15.5
+Pomeroy II,IA,Tornado Alley,49,76.5,2007,0.005071,11.91,11.6
+Blackstone (Top Crop),IL,Midwest,68,102.0,2009,0.005045,11.85,16.4
+OU Spirit,OK,Tornado Alley,44,101.2,2009,0.005026,11.81,6.6
+Elk City,OK,Tornado Alley,43,98.9,2009,0.005006,11.76,13.6
+Sagamore Wind,NM,Rest of U.S.,240,522.8,2020,0.005006,11.76,55.5
+Lakefield,MN,Midwest,137,205.5,2011,0.004987,11.72,19.4
+Hereford 1,TX,Tornado Alley,104,199.9,2014,0.004948,11.64,28.1
+Salt Fork,TX,Tornado Alley,87,174.0,2016,0.004942,11.62,17.2
+Steele Flats,NE,Tornado Alley,44,74.8,2013,0.004923,11.58,9.0
+Bitter Ridge,IN,Midwest,52,146.6,2020,0.004877,11.48,16.7
+Panhandle Wind 2,TX,Tornado Alley,79,181.7,2014,0.004865,11.45,20.6
+Sleeping Bear,OK,Tornado Alley,45,94.5,2007,0.004858,11.44,6.4
+Amazon Wind Farm US Central,OH,Midwest,48,100.8,2016,0.004852,11.42,16.7
+Midland Wind,IL,Midwest,25,105.5,2023,0.004819,11.35,13.4
+Gruver Wind,OK,Tornado Alley,55,155.1,2022,0.004806,11.32,20.7
+Wildhorse Mountain Wind Facility,OK,Tornado Alley,24,82.8,2019,0.004794,11.29,8.0
+White Rock West,OK,Tornado Alley,17,102.0,2023,0.004781,11.27,6.2
+Trinity Hills,TX,Tornado Alley,90,198.0,2012,0.004755,11.21,23.1
+Longhorn,TX,Tornado Alley,100,200.0,2015,0.004735,11.16,18.8
+Century Expansion,IA,Tornado Alley,45,50.0,2008,0.004729,11.15,10.8
+Western Trail,TX,Tornado Alley,130,366.6,2021,0.004729,11.15,17.1
+Whitney Hill,IL,Midwest,24,65.3,2019,0.004652,10.98,11.6
+Meadow Lake II,IN,Midwest,66,99.0,2010,0.004639,10.95,15.3
+Goodnight I,TX,Tornado Alley,57,256.5,2023,0.004619,10.91,18.7
+Grand Ridge,IL,Midwest,66,99.0,2008,0.004619,10.91,15.0
+Spearville II,KS,Tornado Alley,32,48.0,2010,0.004606,10.88,5.6
+Lone Tree,IL,Midwest,32,88.1,2020,0.0046,10.86,12.8
+Pomeroy III,IA,Tornado Alley,40,63.1,2008,0.0046,10.86,10.5
+Turtle Creek,IA,Tornado Alley,56,199.2,2018,0.004587,10.83,18.2
+Jumbo Road,TX,Tornado Alley,162,299.7,2015,0.004568,10.79,25.4
+Northwest Ohio,OH,Midwest,42,105.0,2018,0.004548,10.75,15.7
+Pioneer Prairie I,IA,Tornado Alley,120,198.0,2008,0.004548,10.75,23.3
+Blue Summit III,TX,Tornado Alley,82,200.2,2019,0.004529,10.71,21.2
+Cedar Creek,CO,Rest of U.S.,274,300.5,2007,0.004523,10.69,43.0
+South Plains,TX,Tornado Alley,100,200.0,2015,0.004523,10.69,23.0
+Meadow Lake V,IN,Midwest,50,100.0,2017,0.004503,10.65,14.8
+Little Elk,OK,Tornado Alley,37,74.0,2015,0.004445,10.52,6.6
+East Fork,KS,Tornado Alley,72,195.8,2020,0.004387,10.39,18.3
+Palo Alto II,IA,Tornado Alley,45,90.0,2020,0.004368,10.34,11.6
+Aviator Wind,TX,Tornado Alley,191,525.0,2020,0.004361,10.33,46.3
+Indiana Crossroads II,IN,Midwest,42,201.6,2023,0.004355,10.32,14.3
+Foard City,TX,Tornado Alley,139,350.3,2019,0.004323,10.24,22.4
+Goodwell,OK,Tornado Alley,100,200.0,2015,0.004316,10.23,18.6
+Hart Wind,TX,Tornado Alley,59,195.9,2025,0.004297,10.19,22.1
+Otter Creek,IL,Midwest,42,158.2,2020,0.004297,10.19,14.0
+Blackwell,OK,Tornado Alley,26,59.8,2012,0.004284,10.16,8.3
+Bethel,TX,Tornado Alley,120,276.0,2017,0.004265,10.11,26.3
+Sunflower Wind (KS),KS,Tornado Alley,76,214.3,2023,0.004252,10.08,15.8
+Quilt Block,WI,Midwest,49,98.0,2017,0.004213,10.0,18.8
+Rippey,IA,Tornado Alley,20,50.0,2012,0.004181,9.92,7.6
+Ivester,IA,Tornado Alley,35,90.8,2018,0.004161,9.88,9.5
+Wolf Ridge,TX,Tornado Alley,75,120.0,2008,0.004161,9.88,12.7
+Nobles,MN,Midwest,133,213.1,2010,0.004148,9.85,17.2
+Kossuth County Wind,IA,Tornado Alley,24,67.1,2022,0.00409,9.72,10.3
+Ledyard Windpower,IA,Tornado Alley,46,207.0,2022,0.004077,9.69,12.3
+Prevailing Wind,SD,Tornado Alley,57,216.6,2020,0.004077,9.69,28.8
+Amazon Wind Farm (Fowler Ridge),IN,Midwest,65,149.5,2015,0.004071,9.68,13.6
+Young Wind Project,TX,Tornado Alley,177,499.1,2022,0.004052,9.63,34.0
+Prairie Breeze II,NE,Tornado Alley,41,73.4,2015,0.004045,9.62,16.8
+Blazing Star 2,MN,Midwest,100,218.0,2021,0.003974,9.46,33.7
+Weatherford Wind Energy Center Expansion,OK,Tornado Alley,27,43.2,2005,0.003968,9.44,5.9
+Capricorn Ridge,TX,Tornado Alley,210,367.0,2017,0.003955,9.41,41.6
+Griffin Trail Wind,TX,Tornado Alley,80,225.6,2021,0.003942,9.38,21.8
+Bobcat Bluff,TX,Tornado Alley,100,162.0,2012,0.003916,9.33,16.7
+Barton,IA,Tornado Alley,80,160.0,2009,0.00391,9.31,15.5
+Hoosier,IN,Midwest,53,106.0,2009,0.00391,9.31,13.0
+unknown Knox County,IL,Midwest,13,0.0,,0.00389,9.27,9.6
+Marshall Wind Energy,KS,Tornado Alley,36,72.0,2016,0.003877,9.24,7.8
+30 MW Iowa DG Portfolio,IA,Tornado Alley,10,30.0,2017,0.003871,9.22,7.6
+Reading Wind Facility,KS,Tornado Alley,62,200.1,2020,0.003865,9.21,19.7
+Mesquite Star,TX,Tornado Alley,118,418.9,2020,0.003852,9.18,30.4
+Odell,MN,Midwest,100,200.0,2016,0.003852,9.18,15.1
+unknown Throckmorton County,TX,Tornado Alley,270,0.0,2026,0.003845,9.17,27.5
+Rush Creek I,CO,Rest of U.S.,200,400.0,2018,0.003839,9.15,58.1
+Meridian Way,KS,Tornado Alley,35,105.0,2008,0.003832,9.14,8.3
+Senate,TX,Tornado Alley,75,150.0,2012,0.003832,9.14,16.6
+Briscoe,TX,Tornado Alley,81,149.8,2015,0.003819,9.11,15.1
+Amadeus,TX,Tornado Alley,96,250.1,2020,0.003813,9.09,27.8
+Chickasaw County Wind Energy Center,IA,Tornado Alley,66,202.4,2023,0.003806,9.08,17.7
+Conception Wind Project,MO,Midwest,24,50.4,2008,0.003794,9.05,9.2
+Old Settler Wind,TX,Tornado Alley,63,151.2,2017,0.003748,8.95,19.1
+Blue Summit,TX,Tornado Alley,85,139.7,2012,0.003729,8.9,17.4
+Top of Iowa,IA,Tornado Alley,88,79.2,2001,0.003729,8.9,12.6
+unknown Wayne County,NE,Tornado Alley,21,0.0,2022,0.003703,8.84,11.0
+EcoGrove,IL,Midwest,67,100.5,2009,0.003697,8.83,16.5
+Willow Springs Wind Farm,TX,Tornado Alley,100,250.0,2017,0.003697,8.83,21.7
+Horse Hollow II,TX,Tornado Alley,130,299.0,2017,0.003671,8.77,35.1
+Roscoe,TX,Tornado Alley,209,209.0,2008,0.003665,8.75,30.7
+Crowned Ridge II,SD,Tornado Alley,88,200.6,2020,0.003606,8.62,40.3
+unknown Noble County,OK,Tornado Alley,12,0.0,2025,0.003606,8.62,4.0
+Canyon Wind,TX,Tornado Alley,111,308.8,2024,0.003568,8.53,29.0
+GSG Repower,IL,Midwest,26,88.4,2007,0.003548,8.49,12.7
+Pyron (Roscoe III),TX,Tornado Alley,166,265.6,2009,0.003548,8.49,29.7
+Lockett,TX,Tornado Alley,75,183.8,2019,0.003542,8.47,16.5
+Red Pine,MN,Midwest,100,200.0,2017,0.003529,8.44,26.5
+Horse Creek Wind,TX,Tornado Alley,100,230.0,2016,0.003523,8.43,22.9
+Courtenay,ND,Rest of U.S.,100,200.0,2016,0.003516,8.42,26.1
+Cow Branch Wind Project,MO,Midwest,24,50.4,2008,0.00349,8.36,6.1
+Elk River,KS,Tornado Alley,100,150.0,2005,0.003484,8.34,10.6
+Meadow Lake IV,IN,Midwest,47,98.7,2010,0.003477,8.33,11.5
+unknown Audubon County,IA,Tornado Alley,7,16.8,2018,0.003471,8.31,5.5
+Lakeswind,MN,Midwest,32,48.0,2014,0.003465,8.3,13.1
+Crystal Lake III,IA,Tornado Alley,44,66.0,2009,0.003458,8.28,10.4
+Glacier Hills,WI,Midwest,90,162.0,2011,0.003452,8.27,22.3
+Deuel Harvest North,SD,Tornado Alley,109,301.1,2021,0.003439,8.24,34.3
+Shannon,TX,Tornado Alley,119,204.1,2015,0.003419,8.19,11.6
+Bent Tree,MN,Midwest,122,201.3,2011,0.003406,8.16,12.7
+Tahoka Wind,TX,Tornado Alley,120,300.0,2018,0.003387,8.12,24.7
+Falvez Astra,TX,Tornado Alley,68,163.2,2017,0.003368,8.07,17.8
+Meridian Way II,KS,Tornado Alley,32,96.0,2008,0.003368,8.07,7.3
+Lacy Creek Wind Project (Edmondson Ranch Wind Energy),TX,Tornado Alley,107,298.7,2022,0.003355,8.05,36.7
+unknown Parmer County,TX,Tornado Alley,75,0.0,2026,0.003348,8.03,20.6
+Blue Canyon I,OK,Tornado Alley,45,74.2,2003,0.003342,8.02,5.7
+Flat Water,NE,Tornado Alley,40,60.0,2010,0.003342,8.02,6.1
+King Creek 1,TX,Tornado Alley,96,396.6,2022,0.003342,8.02,23.9
+Bronco Plains,CO,Rest of U.S.,108,299.4,2020,0.003303,7.93,44.7
+Capricorn Ridge expansion,TX,Tornado Alley,197,295.5,2017,0.003303,7.93,34.8
+Forward Wind Project,WI,Midwest,86,129.0,2008,0.003297,7.91,23.1
+unknown Bureau County,IL,Midwest,22,0.0,2021,0.003271,7.85,9.1
+Rosewater,IN,Midwest,25,102.0,2020,0.003258,7.82,10.7
+Endeavor,IA,Tornado Alley,40,99.0,2008,0.003232,7.76,11.1
+Grand Ridge III/IV,IL,Midwest,40,60.0,2009,0.003232,7.76,10.5
+Elm Creek II,MN,Midwest,62,148.8,2010,0.003219,7.73,10.9
+Inadale (Roscoe IV),TX,Tornado Alley,197,197.0,2009,0.003206,7.7,26.8
+McAdoo,TX,Tornado Alley,100,150.0,2008,0.003206,7.7,16.5
+Pioneer Prairie II,IA,Tornado Alley,62,102.3,2009,0.003161,7.6,13.9
+Llano Estacado Wind Ranch at White Deer,TX,Tornado Alley,79,79.0,2001,0.003142,7.55,12.8
+Central Plains,KS,Tornado Alley,33,99.0,2009,0.003129,7.52,9.5
+Nobles 2 Power Partners,MN,Midwest,74,250.4,2020,0.003129,7.52,15.6
+Buffalo Bear,OK,Tornado Alley,9,18.9,2008,0.003116,7.49,4.0
+Sage Draw,TX,Tornado Alley,120,338.4,2020,0.00311,7.48,22.6
+Crowned Ridge I,SD,Tornado Alley,87,200.1,2019,0.003103,7.46,34.6
+Horse Hollow Wind Energy Center,TX,Tornado Alley,140,210.0,2017,0.003084,7.42,28.8
+Charles City,IA,Tornado Alley,50,75.0,2008,0.003071,7.39,12.3
+Greensburg,KS,Tornado Alley,10,12.5,2010,0.003071,7.39,3.7
+White Mesa,TX,Tornado Alley,180,507.6,2021,0.003071,7.39,44.0
+Carousel,CO,Rest of U.S.,87,147.9,2015,0.003065,7.38,28.4
+Cedar Creek II,CO,Rest of U.S.,122,248.3,2011,0.003065,7.38,27.4
+Crane Creek,IA,Tornado Alley,66,99.0,2009,0.003045,7.33,16.3
+Badger Wind,ND,Rest of U.S.,92,257.6,2025,0.003026,7.29,28.6
+Grand Meadow,MN,Midwest,67,108.5,2008,0.003026,7.29,12.1
+Santa Rita,TX,Tornado Alley,120,300.0,2018,0.003026,7.29,39.1
+Panther Creek Wind,IL,Midwest,16,54.4,2025,0.003013,7.26,7.4
+Prairie Star,MN,Midwest,61,100.7,2008,0.003013,7.26,13.0
+Trimont Wind,MN,Midwest,67,107.2,2005,0.002974,7.17,12.0
+Lost Lakes Wind Farm,IA,Tornado Alley,61,100.7,2009,0.002961,7.14,9.4
+Wildorado,TX,Tornado Alley,70,161.0,2007,0.002955,7.12,19.4
+unknown Navarro County,TX,Tornado Alley,37,0.0,2026,0.002948,7.11,15.3
+Limon III,CO,Rest of U.S.,118,200.6,2014,0.002942,7.09,35.9
+Spinning Spur Wind Ranch,TX,Tornado Alley,70,161.0,2012,0.002942,7.09,25.8
+Intrepid Expansion,IA,Tornado Alley,15,15.0,2005,0.002916,7.03,5.1
+Canadian Breaks,TX,Tornado Alley,84,193.2,2019,0.002903,7.0,16.6
+Laredo Ridge,NE,Tornado Alley,54,81.0,2011,0.002897,6.99,11.1
+Tatanka,ND,Rest of U.S.,120,180.0,2008,0.002897,6.99,30.9
+Fenton,MN,Midwest,137,205.5,2007,0.002884,6.96,16.5
+Keechi,TX,Tornado Alley,55,110.0,2015,0.002884,6.96,12.5
+Ashtabula II,ND,Rest of U.S.,80,120.0,2009,0.002877,6.94,17.2
+Azure Sky Wind Project,TX,Tornado Alley,79,350.1,2022,0.002877,6.94,20.6
+Bluegrass Ridge,MO,Midwest,26,54.6,2007,0.002871,6.93,7.0
+Cedar Point,CO,Rest of U.S.,139,250.2,2011,0.002845,6.87,35.6
+Stephens Ranch 1,TX,Tornado Alley,118,211.2,2014,0.002845,6.87,24.8
+Buffalo Ridge,SD,Tornado Alley,64,163.2,2022,0.002826,6.82,23.4
+Mariah North Wind,TX,Tornado Alley,96,230.4,2016,0.002826,6.82,23.9
+Majestic II,TX,Tornado Alley,51,79.6,2012,0.002813,6.79,11.9
+Blazing Star 1,MN,Midwest,100,200.0,2020,0.002806,6.78,25.8
+Niyol Wind,CO,Rest of U.S.,74,206.4,2021,0.0028,6.76,28.8
+Diversion Wind,TX,Tornado Alley,59,200.6,2024,0.002794,6.75,10.8
+Independence Wind Farm,IA,Tornado Alley,20,55.4,2021,0.002794,6.75,10.5
+Minn-Dakota,SD,Tornado Alley,100,150.0,2007,0.002787,6.73,23.1
+Broken Bow I,NE,Tornado Alley,50,80.0,2012,0.002781,6.72,20.0
+Mendota Hills Repowering,IL,Midwest,29,76.1,2019,0.002768,6.69,11.2
+Wapsipinicon Wind,MN,Midwest,67,100.5,2008,0.002768,6.69,11.1
+Escalade,TX,Tornado Alley,65,336.0,2022,0.002761,6.67,14.5
+unknown Paulding County,OH,Midwest,23,0.0,2025,0.002761,6.67,9.5
+Amazon Wind Farm US East,NC,Rest of U.S.,104,208.0,2017,0.002755,6.66,16.9
+Logan's Gap Wind,TX,Tornado Alley,87,200.1,2015,0.002742,6.63,26.9
+unknown Blaine County,OK,Tornado Alley,5,0.0,,0.002716,6.56,3.2
+Hog Creek,OH,Midwest,30,66.0,2017,0.002703,6.53,11.2
+Dakota Range I and II,SD,Tornado Alley,72,305.6,2022,0.002697,6.52,30.1
+Shady Oaks II,IL,Midwest,22,108.2,2023,0.002697,6.52,9.8
+Carroll Area,IA,Tornado Alley,9,20.7,2015,0.00269,6.5,4.6
+Blue Summit II,TX,Tornado Alley,41,99.4,2018,0.002684,6.49,12.5
+Maverick Creek,TX,Tornado Alley,126,488.3,2020,0.002665,6.44,32.9
+Roosevelt,NM,Rest of U.S.,125,250.0,2015,0.002665,6.44,33.2
+Elm Creek,MN,Midwest,66,99.0,2008,0.002652,6.41,10.3
+Flat Top,TX,Tornado Alley,100,200.0,2018,0.002652,6.41,32.5
+Noble Great Plains,TX,Tornado Alley,76,114.0,2009,0.002652,6.41,11.4
+Walleye,MN,Midwest,40,110.7,2022,0.002652,6.41,15.8
+Turkey Track,TX,Tornado Alley,113,169.5,2008,0.002645,6.4,24.7
+Grand Ridge II,IL,Midwest,34,51.0,2009,0.002626,6.35,8.5
+Spinning Spur 2,TX,Tornado Alley,87,160.9,2014,0.002626,6.35,23.0
+Ashtabula III,ND,Rest of U.S.,39,62.4,2010,0.002619,6.34,16.5
+Camp Springs,TX,Tornado Alley,87,130.5,2007,0.002619,6.34,19.4
+Top of Iowa II,IA,Tornado Alley,40,80.0,2008,0.002606,6.31,8.8
+Mower County Wind Energy Center,MN,Midwest,43,98.9,2006,0.002594,6.28,12.9
+Roadrunner,TX,Tornado Alley,90,253.2,2024,0.002587,6.26,23.8
+Black Oak Getty,MN,Midwest,39,78.0,2016,0.002574,6.23,15.5
+Prairie Rose,MN,Midwest,119,199.9,2012,0.002574,6.23,15.3
+Rattlesnake,TX,Tornado Alley,118,211.2,2015,0.002568,6.22,28.3
+Goldthwaite,TX,Tornado Alley,86,148.6,2014,0.002561,6.2,32.3
+Sweetwater IVa,TX,Tornado Alley,135,135.0,2007,0.002548,6.17,23.1
+Day County Wind Project,SD,Tornado Alley,66,105.6,2010,0.002542,6.16,27.8
+unknown Cheyenne County,CO,Rest of U.S.,88,0.0,2025,0.002529,6.13,29.1
+Prescott Wind Farm I,IA,Tornado Alley,11,47.3,2024,0.002523,6.11,4.4
+Gopher Creek Wind Farm,TX,Tornado Alley,79,158.0,2019,0.00251,6.08,18.4
+Panorama Wind,CO,Rest of U.S.,66,145.0,2022,0.002497,6.05,22.7
+Broken Bow II,NE,Tornado Alley,43,73.1,2014,0.00249,6.04,17.4
+Merricourt,ND,Rest of U.S.,75,150.0,2020,0.00249,6.04,23.1
+Red Barn Wind,WI,Midwest,28,92.4,2023,0.002484,6.02,13.2
+El Campo,TX,Tornado Alley,67,242.8,2020,0.002465,5.98,12.8
+Majestic,TX,Tornado Alley,53,84.8,2009,0.002465,5.98,10.4
+Horse Hollow III,TX,Tornado Alley,149,223.5,2017,0.002458,5.96,22.9
+Prairie Breeze III,NE,Tornado Alley,20,35.8,2016,0.002458,5.96,10.2
+Priddy,TX,Tornado Alley,63,302.4,2022,0.002452,5.94,28.9
+Stephens Ranch II,TX,Tornado Alley,92,164.7,2015,0.002452,5.94,21.2
+Lone Star I,TX,Tornado Alley,100,200.0,2007,0.002439,5.91,23.0
+Lake Benton I,MN,Midwest,139,104.2,1998,0.002419,5.87,20.0
+Amazon Wind Farm Texas,TX,Tornado Alley,110,253.0,2017,0.002413,5.85,17.8
+Mesquite Creek,TX,Tornado Alley,118,211.2,2015,0.002413,5.85,21.0
+Bronco Plains Wind II,CO,Rest of U.S.,72,199.0,2023,0.0024,5.82,30.9
+Crocker,SD,Tornado Alley,77,209.4,2019,0.002394,5.81,26.6
+Blue Sky - Green Field,WI,Midwest,88,145.2,2008,0.002381,5.78,11.6
+Broadview Energy JN LLC,NM,Rest of U.S.,79,181.7,2017,0.002374,5.76,22.4
+Coyote,TX,Tornado Alley,59,242.6,2021,0.002374,5.76,17.5
+Camp Springs II,TX,Tornado Alley,80,120.0,2008,0.002361,5.73,17.5
+Petersburg,NE,Tornado Alley,27,40.5,2011,0.002361,5.73,9.8
+Mesquite Sky,TX,Tornado Alley,68,340.0,2021,0.002348,5.7,22.4
+Foxtail Wind,ND,Rest of U.S.,75,150.0,2019,0.002329,5.66,21.6
+Montgomery Ranch Wind Farm,TX,Tornado Alley,45,202.5,2024,0.002323,5.64,12.0
+unknown Grant County,WV,Rest of U.S.,87,0.0,,0.002323,5.64,33.1
+Fluvanna I,TX,Tornado Alley,74,155.4,2017,0.002316,5.63,17.1
+Emmons-Logan,ND,Rest of U.S.,102,216.4,2019,0.002297,5.58,38.0
+Panther Creek III,TX,Tornado Alley,133,212.8,2009,0.002297,5.58,20.3
+Limon II,CO,Rest of U.S.,125,200.0,2012,0.00229,5.56,28.0
+High Lonesome,TX,Tornado Alley,182,549.3,2019,0.002284,5.55,55.7
+Panther Creek I,TX,Tornado Alley,95,153.9,2008,0.002284,5.55,20.2
+Sweetwater Phase III,TX,Tornado Alley,90,144.0,2005,0.002284,5.55,21.3
+Grady,NM,Rest of U.S.,84,220.5,2019,0.002277,5.53,27.1
+Rush Creek II,CO,Rest of U.S.,100,200.0,2018,0.002265,5.5,38.9
+Limon I,CO,Rest of U.S.,125,200.0,2012,0.002252,5.47,28.3
+Lone Star II,TX,Tornado Alley,100,200.0,2008,0.002219,5.4,20.4
+Northeast Colorado Wind,CO,Rest of U.S.,81,175.7,2009,0.002219,5.4,21.2
+Buffalo Ridge II,SD,Tornado Alley,105,210.0,2010,0.002213,5.38,24.0
+Lorenzo Winds,TX,Tornado Alley,36,80.5,2018,0.002213,5.38,12.2
+Isabella I & II,MI,Midwest,136,383.5,2021,0.0022,5.35,45.3
+Mountain Breeze,CO,Rest of U.S.,62,171.7,2020,0.002194,5.34,20.7
+Flying Cloud,IA,Tornado Alley,29,43.5,2003,0.002187,5.32,6.9
+Timbermill Wind,NC,Rest of U.S.,45,189.0,2024,0.002187,5.32,12.9
+unknown Boone County,IA,Tornado Alley,5,0.0,2022,0.002168,5.28,4.1
+Heartland Farms Wind,MI,Midwest,72,200.4,2023,0.002161,5.26,33.9
+Green Pastures I,TX,Tornado Alley,50,150.0,2015,0.002155,5.24,11.8
+La Casa Wind,TX,Tornado Alley,54,150.7,2025,0.002129,5.18,18.5
+Barton Chapel,TX,Tornado Alley,60,120.0,2009,0.00211,5.14,9.1
+Crow Lake,SD,Tornado Alley,101,151.5,2011,0.002071,5.05,35.2
+Green Pastures II,TX,Tornado Alley,50,150.0,2015,0.002065,5.03,11.3
+Santa Rita East,TX,Tornado Alley,120,302.4,2019,0.002065,5.03,26.7
+Blue Cloud I,TX,Tornado Alley,43,148.3,2018,0.002045,4.98,14.7
+Loraine,TX,Tornado Alley,68,102.0,2010,0.002045,4.98,17.1
+Cerro Gordo Repower,IA,Tornado Alley,16,36.8,2020,0.002039,4.97,5.6
+Wildcat Ranch,TX,Tornado Alley,67,150.6,2018,0.002032,4.95,16.2
+Luverne,ND,Rest of U.S.,33,49.5,2009,0.002026,4.94,12.1
+Windthorst-2,TX,Tornado Alley,28,64.4,2014,0.002026,4.94,6.9
+Ranchland Wind Project,TX,Tornado Alley,63,262.9,2022,0.002006,4.89,23.6
+Sweetland,SD,Tornado Alley,71,198.8,2023,0.002006,4.89,30.8
+Big Blue Wind Farm,MN,Midwest,18,36.0,2012,0.001994,4.86,7.7
+Ranchero,TX,Tornado Alley,120,300.0,2019,0.001994,4.86,38.8
+unknown Stephens County,TX,Tornado Alley,27,0.0,,0.001968,4.8,17.1
+unknown Sterling County,TX,Tornado Alley,65,0.0,2026,0.001948,4.75,17.2
+McNeilus,MN,Midwest,47,52.4,2004,0.001935,4.72,7.9
+Forest Creek Repowering,TX,Tornado Alley,45,126.9,2025,0.001929,4.71,17.1
+Golden Spread Panhandle Wind Ranch,TX,Tornado Alley,34,78.2,2011,0.001929,4.71,9.9
+Cotton Plains Wind,TX,Tornado Alley,21,50.4,2017,0.001916,4.68,9.7
+Elkhorn Ridge,NE,Tornado Alley,27,81.0,2009,0.00191,4.66,9.2
+Tatanka Ridge,SD,Tornado Alley,56,155.0,2021,0.001903,4.65,20.6
+Saratoga,IA,Tornado Alley,33,66.0,2019,0.001871,4.57,10.0
+South Trent Mesa,TX,Tornado Alley,44,101.2,2009,0.001858,4.54,17.3
+Polaris,MI,Midwest,68,168.6,2020,0.001845,4.51,25.4
+Dakota Range III,SD,Tornado Alley,32,153.6,2021,0.001839,4.49,15.4
+Langdon,ND,Rest of U.S.,79,126.4,2007,0.001832,4.48,16.9
+Pomeroy (expansion),IA,Tornado Alley,13,33.7,2011,0.001832,4.48,4.2
+Lake Benton II Repower,MN,Midwest,44,100.2,2019,0.001819,4.45,14.5
+Whirlwind Energy Center,TX,Tornado Alley,26,59.8,2007,0.0018,4.4,7.8
+Spinning Spur 3,TX,Tornado Alley,97,194.0,2015,0.001794,4.38,16.3
+Buffalo Gap 2,TX,Tornado Alley,144,216.0,2007,0.001781,4.35,16.6
+Roundhouse,WY,Rest of U.S.,82,226.6,2020,0.001781,4.35,22.8
+Twin Ridges,PA,Rest of U.S.,68,139.4,2012,0.001781,4.35,21.9
+Elk,IA,Tornado Alley,17,42.5,2011,0.001768,4.32,7.3
+Bull Creek,TX,Tornado Alley,180,180.0,2008,0.001761,4.31,14.9
+JD Wind 4,TX,Tornado Alley,38,79.8,2008,0.001761,4.31,7.6
+Langford,TX,Tornado Alley,100,160.0,2009,0.001755,4.29,22.8
+Trent Mesa,TX,Tornado Alley,83,124.5,2001,0.001755,4.29,14.5
+"Beethoven Wind, LLC",SD,Tornado Alley,43,79.5,2015,0.001729,4.23,12.2
+Buffalo Mountain,TN,Dixie Alley,15,27.0,2004,0.00171,4.18,5.4
+Hardin-Hilltop,IA,Tornado Alley,7,14.7,2007,0.00171,4.18,3.0
+Meridian Wind Park,MI,Midwest,77,222.1,2023,0.001677,4.11,24.1
+Hackberry,TX,Tornado Alley,72,165.6,2008,0.001671,4.09,15.8
+Jumbo Hill,TX,Tornado Alley,57,160.7,2020,0.001671,4.09,21.4
+Gunsight,TX,Tornado Alley,67,119.9,2016,0.001665,4.08,13.0
+Gratiot County,MI,Midwest,72,115.2,2012,0.001658,4.06,25.6
+Mehoopany,PA,Rest of U.S.,88,140.8,2012,0.001658,4.06,31.3
+Brazos Wind Repower,TX,Tornado Alley,38,182.4,2003,0.001645,4.03,11.7
+Endeavor II,IA,Tornado Alley,20,49.6,2008,0.001639,4.01,5.4
+Red Canyon Wind Energy,TX,Tornado Alley,56,84.0,2017,0.001639,4.01,11.6
+Panther Creek II,TX,Tornado Alley,77,124.7,2009,0.001626,3.98,14.4
+unknown Haskell County,TX,Tornado Alley,35,0.0,2026,0.001626,3.98,11.6
+unknown Adair County,IA,Tornado Alley,4,0.0,2020,0.001587,3.89,2.8
+Chevelon Butte Wind Phase I,AZ,Rest of U.S.,57,239.0,2023,0.001574,3.86,44.7
+Century Oak Wind,TX,Tornado Alley,45,153.0,2023,0.001568,3.84,18.1
+Castle Gap Wind,TX,Tornado Alley,41,196.8,2023,0.001548,3.8,19.7
+Pine River,MI,Midwest,65,161.3,2019,0.001548,3.8,24.7
+unknown Kingfisher County,OK,Tornado Alley,3,0.0,2025,0.001548,3.8,1.7
+unknown Pushmataha County,OK,Tornado Alley,5,0.0,2019,0.001548,3.8,2.6
+Bearkat I,TX,Tornado Alley,57,196.7,2017,0.001542,3.78,19.8
+Hawkeye,IA,Tornado Alley,15,37.5,2012,0.001535,3.77,7.1
+Sunray II,TX,Tornado Alley,27,40.5,2009,0.001523,3.73,9.1
+Cedar Ridge Wind Farm,WI,Midwest,41,67.7,2008,0.001503,3.69,10.5
+Gratiot,MI,Midwest,61,97.6,2011,0.001503,3.69,21.7
+Top of Iowa III,IA,Tornado Alley,18,29.7,2008,0.001503,3.69,5.1
+King Mtn. Wind Ranch,TX,Tornado Alley,213,276.9,2001,0.00149,3.66,28.2
+Sweetwater IVb,TX,Tornado Alley,46,105.8,2007,0.001484,3.64,13.9
+Maryneal,TX,Tornado Alley,38,182.4,2021,0.001477,3.63,13.8
+Northern Wind Repower,MN,Midwest,37,100.0,2023,0.001465,3.6,8.4
+Golden West Wind Farm,CO,Rest of U.S.,145,246.5,2015,0.001458,3.58,37.9
+Laurel Mountain,WV,Rest of U.S.,61,100.6,2011,0.001458,3.58,22.7
+Live Oak,TX,Tornado Alley,76,199.5,2018,0.001458,3.58,19.0
+Locust Ridge II,PA,Rest of U.S.,51,102.0,2009,0.001445,3.55,25.8
+Tuscola Bay Wind,MI,Midwest,75,120.0,2012,0.001445,3.55,16.5
+Callahan Divide,TX,Tornado Alley,76,114.0,2017,0.001439,3.53,12.8
+Colorado Green Wind Project (Lamar),CO,Rest of U.S.,101,160.8,2003,0.001426,3.5,36.9
+Colorado Highlands,CO,Rest of U.S.,56,91.0,2013,0.001406,3.46,14.4
+Stoneray II,MN,Midwest,25,64.0,2019,0.0014,3.44,9.0
+Coyote Ridge,SD,Tornado Alley,39,96.7,2019,0.001394,3.42,11.6
+Oso Grande,NM,Rest of U.S.,61,247.4,2020,0.001394,3.42,31.1
+North Dakota Wind I,ND,Rest of U.S.,27,40.5,2003,0.001387,3.41,12.9
+Champion,TX,Tornado Alley,41,94.3,2008,0.001374,3.38,11.5
+North Bend Wind,SD,Tornado Alley,69,194.6,2023,0.001374,3.38,39.3
+Moraine II,MN,Midwest,33,49.5,2009,0.001361,3.35,8.2
+Tuscola II,MI,Midwest,59,100.3,2013,0.001361,3.35,15.6
+New Creek Wind,WV,Rest of U.S.,49,102.5,2016,0.001355,3.33,19.3
+Broadview Energy KW LLC,NM,Rest of U.S.,62,142.6,2017,0.001348,3.31,12.7
+Elbow Creek Wind Farm,TX,Tornado Alley,53,121.9,2008,0.001348,3.31,11.9
+Kit Carson Project,CO,Rest of U.S.,34,51.0,2010,0.001348,3.31,13.7
+unknown Navajo County,AZ,Rest of U.S.,113,0.0,2025,0.001348,3.31,52.1
+unknown Polk County,IA,Tornado Alley,2,0.0,2016,0.001342,3.3,2.4
+Butler Ridge,WI,Midwest,36,54.0,2009,0.001335,3.28,9.3
+Gratiot Farms,MI,Midwest,57,142.3,2020,0.001335,3.28,21.0
+Sand Bluff Repower,TX,Tornado Alley,37,89.5,2022,0.001335,3.28,11.8
+Sweetwater Phase II,TX,Tornado Alley,61,98.8,2017,0.001329,3.27,12.4
+Shamrock Wind Facility (White Mesa Wind III),TX,Tornado Alley,81,223.9,2023,0.001323,3.25,25.7
+Triple H 1,SD,Tornado Alley,92,250.2,2020,0.001297,3.19,23.5
+Winnebago I,IA,Tornado Alley,10,20.0,2008,0.001297,3.19,3.9
+unknown Randolph County,IN,Midwest,5,20.2,,0.00129,3.17,4.9
+Big Sampson Wind,TX,Tornado Alley,60,270.0,2025,0.001271,3.13,24.7
+Crofton Bluffs,NE,Tornado Alley,22,42.0,2012,0.001271,3.13,6.1
+Cross Winds Energy Park,MI,Midwest,62,111.0,2014,0.001271,3.13,14.5
+Hardscrabble,NY,Rest of U.S.,37,74.0,2011,0.001271,3.13,21.4
+Stanton Energy Center,TX,Tornado Alley,80,120.0,2008,0.001271,3.13,13.2
+unknown Kiowa County,CO,Rest of U.S.,6,0.0,2026,0.001271,3.13,6.8
+Spring Canyon Expansion,CO,Rest of U.S.,35,62.6,2014,0.001265,3.11,12.5
+Junction Hilltop Wind,IA,Tornado Alley,5,8.0,2012,0.001245,3.06,2.2
+Pegasus II,MI,Midwest,32,80.0,2020,0.001226,3.02,14.2
+Spring Canyon,CO,Rest of U.S.,40,60.0,2006,0.0012,2.96,12.0
+unknown Sac County,IA,Tornado Alley,2,0.0,2020,0.001194,2.94,2.1
+Oak Glen Wind Project,MN,Midwest,24,43.2,2011,0.001181,2.91,4.9
+Sweetwater V,TX,Tornado Alley,35,80.5,2007,0.001181,2.91,11.0
+Echo,MI,Midwest,70,112.0,2014,0.001174,2.89,19.3
+Rattlesnake Wind,TX,Tornado Alley,64,160.0,2018,0.001168,2.88,13.2
+Allegheny Ridge,PA,Rest of U.S.,42,84.0,2007,0.001161,2.86,17.5
+Cross Winds,IA,Tornado Alley,10,21.0,2007,0.001161,2.86,3.1
+Appaloosa Run,TX,Tornado Alley,62,171.9,2022,0.001155,2.85,15.5
+Moraine Wind Power project,MN,Midwest,34,51.0,2003,0.001155,2.85,6.6
+Beebe Community Wind,MI,Midwest,34,81.6,2012,0.001129,2.78,17.7
+Border Winds Project,ND,Rest of U.S.,75,150.0,2015,0.001123,2.77,14.3
+Roanoke Wind Farm,IL,Midwest,3,0.0,,0.001116,2.75,3.1
+KODE Novus II,OK,Tornado Alley,10,20.0,2012,0.001103,2.72,4.8
+Palmer's Creek,MN,Midwest,18,44.6,2018,0.001097,2.7,7.2
+Ewington,MN,Midwest,9,22.1,2008,0.00109,2.69,4.2
+Montfort Wind Farm,WI,Midwest,20,30.0,2001,0.00109,2.69,5.4
+Notrees,TX,Tornado Alley,96,152.6,2009,0.00109,2.69,29.1
+Armenia Mountain,PA,Rest of U.S.,67,100.5,2009,0.001084,2.67,29.4
+Waymart Wind Farm,PA,Rest of U.S.,43,64.5,2003,0.001077,2.66,19.6
+Chevelon Butte Wind Phase II,AZ,Rest of U.S.,48,216.0,2024,0.001058,2.61,30.0
+North Allegheny,PA,Rest of U.S.,32,64.0,2009,0.001058,2.61,16.1
+CED Centerville Wind Project,IA,Tornado Alley,3,7.9,2021,0.001052,2.59,2.4
+unknown Saline County,NE,Tornado Alley,4,0.0,2021,0.001013,2.5,1.8
+Bearkat II,TX,Tornado Alley,47,162.2,2020,0.001006,2.48,12.9
+Bowman Wind,ND,Rest of U.S.,74,208.7,2025,0.001006,2.48,39.8
+Guthrie WWTP,OK,Tornado Alley,1,0.1,2001,0.001006,2.48,1.1
+Cactus Flats,TX,Tornado Alley,43,148.3,2018,0.000981,2.42,12.8
+Crossing Trails,CO,Rest of U.S.,25,104.0,2021,0.000981,2.42,14.4
+Perennial Wind,NE,Tornado Alley,3,6.9,2018,0.000981,2.42,1.8
+San Juan Mesa,NM,Rest of U.S.,120,120.0,2005,0.000981,2.42,24.1
+Baldwin,ND,Rest of U.S.,64,102.4,2010,0.000974,2.41,23.9
+Frisco,TX,Tornado Alley,10,20.0,2012,0.000974,2.41,4.2
+Bluestone Wind,NY,Rest of U.S.,26,111.8,2023,0.000968,2.39,18.8
+Stoneray,MN,Midwest,13,34.1,2018,0.000968,2.39,5.5
+Roundhouse Wind II,WY,Rest of U.S.,38,87.4,2023,0.000961,2.37,12.3
+Creston Ridge Expansion,NE,Tornado Alley,3,6.9,2017,0.000955,2.36,2.1
+Goat Phase I,TX,Tornado Alley,80,80.0,2008,0.000955,2.36,10.1
+Mason Wind LLC Perry,IA,Tornado Alley,3,6.0,2017,0.000955,2.36,1.7
+Bitworks,AR,Dixie Alley,1,0.1,2003,0.000948,2.34,1.1
+Michigan Wind II,MI,Midwest,50,90.0,2011,0.000948,2.34,9.4
+Odin,MN,Midwest,10,20.0,2008,0.000948,2.34,4.5
+Twin Buttes II,CO,Rest of U.S.,36,75.0,2017,0.000942,2.33,24.4
+unknown Ford County,KS,Tornado Alley,1,0.0,2013,0.000935,2.31,1.2
+Buckthorn,TX,Tornado Alley,29,100.0,2017,0.000929,2.3,8.6
+Milo,NM,Rest of U.S.,25,49.6,2016,0.000929,2.3,11.6
+unknown Somerset County,PA,Rest of U.S.,18,0.0,,0.000929,2.3,11.4
+Heart of Texas,TX,Tornado Alley,64,179.9,2020,0.000923,2.28,10.3
+Cirrus 1,TX,Tornado Alley,17,61.2,2012,0.00091,2.25,7.9
+Langdon II,ND,Rest of U.S.,27,43.7,2008,0.00091,2.25,8.4
+Seymour Hills,TX,Tornado Alley,12,30.2,2019,0.000897,2.22,4.9
+Brookfield Wind Park,MI,Midwest,44,74.8,2014,0.00089,2.2,10.9
+unknown Cambria County,PA,Rest of U.S.,27,0.0,2025,0.00089,2.2,14.4
+unknown Nodaway County,MO,Midwest,2,0.0,,0.00089,2.2,2.2
+Cedar Springs I,WY,Rest of U.S.,72,199.4,2020,0.000884,2.19,67.5
+Mountaineer Wind Energy Center (Thomas),WV,Rest of U.S.,44,66.0,2002,0.000884,2.19,13.2
+Rugby,ND,Rest of U.S.,71,149.1,2009,0.000884,2.19,14.6
+Criterion,MD,Rest of U.S.,28,64.4,2010,0.000877,2.17,12.7
+Community Wind South,MN,Midwest,14,30.8,2012,0.000871,2.15,3.6
+Wessington Springs,SD,Tornado Alley,34,51.0,2009,0.000871,2.15,14.2
+Fort Hays State University,KS,Tornado Alley,2,4.0,2013,0.000865,2.14,1.3
+Grant County,MN,Midwest,10,20.0,2010,0.000865,2.14,4.9
+Snyder,TX,Tornado Alley,21,63.0,2007,0.000865,2.14,6.4
+Willow Creek Wind Energy,SD,Tornado Alley,38,106.4,2020,0.000865,2.14,22.7
+Perrin Ranch,AZ,Rest of U.S.,62,99.2,2012,0.000858,2.12,24.1
+Loess Hills Wind Project,MO,Midwest,4,5.0,2008,0.000852,2.11,1.5
+Pioneer Hutt Wind,TX,Tornado Alley,51,140.2,2024,0.000852,2.11,10.9
+Loraine II,TX,Tornado Alley,32,48.0,2011,0.000845,2.09,7.1
+Prairie II,IA,Tornado Alley,2,4.0,2018,0.000845,2.09,1.8
+BTI Wind,KS,Tornado Alley,1,0.1,2010,0.000839,2.07,1.0
+Black Rock,WV,Rest of U.S.,23,115.0,2021,0.000839,2.07,12.0
+Deerfield,MI,Midwest,72,149.0,2017,0.000839,2.07,13.8
+Jeffers,MN,Midwest,20,50.0,2008,0.000839,2.07,4.7
+Mozart,TX,Tornado Alley,12,30.0,2012,0.000839,2.07,6.0
+Rock Creek Wind Energy Center II,WY,Rest of U.S.,66,402.6,2025,0.000839,2.07,23.1
+DeWind Little Pringle #2,TX,Tornado Alley,5,10.0,2010,0.000826,2.04,3.8
+Pleasant Hill,TX,Tornado Alley,11,19.8,2015,0.000826,2.04,4.6
+Stony Creek,PA,Rest of U.S.,35,52.5,2009,0.000826,2.04,12.3
+TB Flats I & II,WY,Rest of U.S.,132,503.2,2021,0.000826,2.04,57.7
+Twin Buttes,CO,Rest of U.S.,50,75.0,2007,0.000826,2.04,21.4
+Prairie Winds ND 1,ND,Rest of U.S.,77,115.5,2009,0.000819,2.03,33.0
+Farmers' coops/Westridge,MN,Midwest,18,17.1,2003,0.000813,2.01,4.7
+Lincoln Wind Energy Facility,NE,Tornado Alley,2,1.3,1998,0.000813,2.01,1.2
+Peetz Table Wind Farm,CO,Rest of U.S.,33,29.7,2001,0.000813,2.01,8.2
+Ruthton Wind Farm,MN,Midwest,24,15.8,2001,0.000813,2.01,6.7
+FHSU Wind,KS,Tornado Alley,1,2.0,2013,0.000806,2.0,1.2
+Highland II,IA,Tornado Alley,3,7.0,2015,0.000806,2.0,2.5
+Lane City Wind,TX,Tornado Alley,45,202.5,2025,0.000806,2.0,11.6
+unknown Murray County,OK,Tornado Alley,1,0.0,2021,0.000806,2.0,1.2
+Langdon - OTP,ND,Rest of U.S.,27,40.5,2008,0.0008,1.98,7.5
+Casselman,PA,Rest of U.S.,23,34.5,2007,0.000794,1.96,10.9
+Creston Ridge,NE,Tornado Alley,4,6.8,2015,0.000794,1.96,1.7
+Cross Winds Energy Park III,MI,Midwest,33,75.9,2019,0.000794,1.96,9.1
+Big Spring I,TX,Tornado Alley,43,29.4,1999,0.000787,1.95,7.0
+Iowa Lakes Lakota Wind,IA,Tornado Alley,7,10.5,2009,0.000787,1.95,2.4
+unknown Caddo County,OK,Tornado Alley,1,0.0,2023,0.000787,1.95,1.0
+Iowa Lakes Superior Wind,IA,Tornado Alley,7,10.5,2009,0.000781,1.93,2.5
+Mason Wind LLC Mason City,IA,Tornado Alley,5,10.0,2017,0.000781,1.93,2.4
+Pheasant Run I,MI,Midwest,44,74.8,2013,0.000781,1.93,9.4
+Buffalo Gap Wind Farm,TX,Tornado Alley,18,32.4,2005,0.000774,1.92,7.2
+Campbell County,SD,Tornado Alley,55,93.5,2015,0.000774,1.92,16.7
+Silver Star I,TX,Tornado Alley,24,48.0,2008,0.000774,1.92,7.2
+unknown Pottawattamie County,IA,Tornado Alley,1,0.0,2013,0.000774,1.92,1.1
+Boswell Springs,WY,Rest of U.S.,97,329.8,2024,0.000768,1.9,21.7
+Crawfish Wind Project (Prairie Switch),TX,Tornado Alley,48,163.2,2024,0.000761,1.89,11.4
+Goat Phase II,TX,Tornado Alley,29,69.6,2009,0.000761,1.89,8.0
+Sweetwater,TX,Tornado Alley,25,37.5,2017,0.000761,1.89,7.1
+Stuart,IA,Tornado Alley,1,0.7,2005,0.000748,1.85,1.3
+Bingham Lake,MN,Midwest,12,15.0,2006,0.000742,1.84,2.9
+DeWind Little Pringle #1,TX,Tornado Alley,5,10.0,2010,0.000742,1.84,3.4
+"GWE, LLC",IA,Tornado Alley,2,4.0,2012,0.000742,1.84,1.4
+Michigan Wind I,MI,Midwest,46,69.0,2008,0.000742,1.84,12.2
+unknown Steuben County,NY,Rest of U.S.,37,0.0,,0.000735,1.82,25.1
+Cedar Springs II,WY,Rest of U.S.,72,199.4,2020,0.000729,1.81,55.7
+Danielson,MN,Midwest,12,20.0,2011,0.000729,1.81,2.9
+Highland Wind Project,PA,Rest of U.S.,25,62.5,2009,0.000729,1.81,10.9
+Corriedale Wind Energy Project,WY,Rest of U.S.,21,59.2,2020,0.000723,1.79,9.3
+Noble Wethersfield,NY,Rest of U.S.,84,126.0,2009,0.000723,1.79,24.2
+Ocotillo,TX,Tornado Alley,26,54.6,2008,0.000723,1.79,6.4
+Pegasus,MI,Midwest,19,48.8,2019,0.000723,1.79,8.3
+unknown Taylor County,TX,Tornado Alley,12,0.0,2026,0.000723,1.79,6.7
+Brady Wind I,ND,Rest of U.S.,87,149.7,2016,0.000716,1.77,45.2
+Greenfield Wind,IA,Tornado Alley,1,1.6,2012,0.000716,1.77,1.3
+Wiota Wind,IA,Tornado Alley,1,1.6,2012,0.000716,1.77,1.1
+unknown Butler County,NE,Tornado Alley,1,0.0,2012,0.00071,1.76,1.1
+Kimball Wind Farm,NE,Tornado Alley,12,30.0,2018,0.000703,1.74,8.9
+Agriwind,IL,Midwest,4,8.4,2008,0.000697,1.73,1.9
+Harvest II,MI,Midwest,33,59.4,2012,0.000697,1.73,11.4
+Fourmile Ridge,MD,Rest of U.S.,16,40.0,2014,0.00069,1.71,8.7
+Highland North,PA,Rest of U.S.,30,75.0,2012,0.00069,1.71,10.3
+Polk County Renewables,NE,Tornado Alley,1,2.5,2019,0.00069,1.71,1.2
+South Chestnut,PA,Rest of U.S.,23,46.0,2012,0.00069,1.71,9.9
+High Sheldon,NY,Rest of U.S.,75,112.5,2009,0.000684,1.7,18.7
+Pinnacle,WV,Rest of U.S.,23,55.2,2012,0.000684,1.7,9.8
+Sky Volt,IA,Tornado Alley,1,1.7,2012,0.000684,1.7,1.2
+Peyton Creek II,TX,Tornado Alley,54,243.0,2025,0.000677,1.68,10.1
+Ridgewind,MN,Midwest,11,25.3,2010,0.000677,1.68,3.9
+Wolverine,IA,Tornado Alley,1,1.5,2010,0.000677,1.68,1.2
+unknown Dakota County,NE,Tornado Alley,2,0.0,2015,0.000677,1.68,1.7
+unknown Ellis County,TX,Tornado Alley,6,0.0,2026,0.000677,1.68,3.5
+Ainsworth Wind Project (NPPD),NE,Tornado Alley,36,59.4,2005,0.000658,1.63,7.6
+Bulldog,IA,Tornado Alley,1,1.5,2010,0.000652,1.62,1.1
+Bluestem Franklin County Wind Project (SPPW1),NE,Tornado Alley,2,5.6,2022,0.000645,1.6,1.6
+Dutch Hill/Cohocton,NY,Rest of U.S.,50,125.0,2009,0.000645,1.6,22.4
+Meadow Ridge,IA,Tornado Alley,1,1.6,2012,0.000639,1.58,1.1
+Oak Tree,SD,Tornado Alley,11,20.4,2014,0.000639,1.58,8.2
+Desert Sky,TX,Tornado Alley,76,115.4,2001,0.000632,1.57,12.0
+Forward Fontanelle,IA,Tornado Alley,1,1.6,2012,0.000632,1.57,1.1
+Prescott Wind Farm II,IA,Tornado Alley,1,4.3,2026,0.000632,1.57,1.1
+Wilton Wind Energy Center II,ND,Rest of U.S.,33,49.5,2009,0.000632,1.57,15.0
+Wall Lake Municipal Utilities,IA,Tornado Alley,1,0.7,2003,0.000626,1.55,1.1
+Brady Wind II,ND,Rest of U.S.,72,149.0,2016,0.000619,1.54,38.6
+Caprock Wind Repower,NM,Rest of U.S.,19,85.5,2024,0.000619,1.54,11.9
+Community Wind North,MN,Midwest,12,24.0,2011,0.000619,1.54,5.1
+Sigel Wind Park,MI,Midwest,40,64.0,2012,0.000619,1.54,10.2
+Champion (Roscoe Phase II) Repower,TX,Tornado Alley,6,18.6,2025,0.000613,1.52,5.1
+Meyersdale,PA,Rest of U.S.,20,30.0,2003,0.000613,1.52,7.5
+Beebe 1B,MI,Midwest,21,50.4,2014,0.000606,1.5,9.5
+Maple Ridge,NY,Rest of U.S.,112,184.8,2006,0.000606,1.5,16.9
+AG Land 3,IA,Tornado Alley,1,1.6,2012,0.0006,1.49,1.1
+IDGWP,IA,Tornado Alley,3,2.2,1998,0.0006,1.49,1.5
+Indian Mesa,TX,Tornado Alley,125,82.5,2001,0.0006,1.49,11.4
+Babbitt Ranch Wind,AZ,Rest of U.S.,50,163.0,2024,0.000594,1.47,15.4
+Lookout,PA,Rest of U.S.,18,37.8,2008,0.000594,1.47,7.3
+JD Wind 7,TX,Tornado Alley,8,10.0,2009,0.000587,1.46,2.7
+Beech Ridge,WV,Rest of U.S.,67,100.5,2010,0.000581,1.44,18.6
+Cumberland Rose,IA,Tornado Alley,1,1.6,2012,0.000581,1.44,1.0
+Lakota Ridge,MN,Midwest,15,12.2,1999,0.000574,1.43,4.8
+AG Land 1,IA,Tornado Alley,1,1.6,2012,0.000568,1.41,1.1
+AG Land 5,IA,Tornado Alley,1,1.6,2012,0.000568,1.41,1.3
+AG Land 6,IA,Tornado Alley,1,1.6,2012,0.000568,1.41,1.3
+Green Energy Machine,IA,Tornado Alley,1,1.8,2016,0.000568,1.41,1.0
+North Dakota Wind II,ND,Rest of U.S.,14,21.0,2003,0.000568,1.41,5.3
+Pioneer Grove,IA,Tornado Alley,2,6.0,2012,0.000568,1.41,1.9
+Sherbino II,TX,Tornado Alley,60,120.5,2011,0.000568,1.41,25.3
+unknown Grundy County,IL,Midwest,2,0.0,2020,0.000568,1.41,1.7
+G. McNeilus Wind Farm,MN,Midwest,9,13.5,2003,0.000561,1.39,2.2
+High Lonesome Expansion,TX,Tornado Alley,22,50.6,2020,0.000561,1.39,10.6
+Pantex Renewable Energy Project,TX,Tornado Alley,5,11.5,2014,0.000561,1.39,2.4
+Roseman Energy LLC,IA,Tornado Alley,1,1.8,2017,0.000561,1.39,1.0
+Roth Rock,MD,Rest of U.S.,20,50.0,2011,0.000561,1.39,8.4
+Oliver III,ND,Rest of U.S.,48,99.2,2017,0.000555,1.38,18.6
+PYCO Soaring Wind Farm,TX,Tornado Alley,10,10.0,2008,0.000555,1.38,4.1
+unknown Lubbock County,TX,Tornado Alley,6,0.0,2021,0.000555,1.38,3.3
+JD Wind 10,TX,Tornado Alley,8,10.0,2008,0.000548,1.36,2.5
+New Frontier,ND,Rest of U.S.,29,100.0,2018,0.000548,1.36,10.1
+Oliver IV,ND,Rest of U.S.,73,204.4,2024,0.000548,1.36,18.8
+Wind GEM,IA,Tornado Alley,1,1.9,2015,0.000548,1.36,1.0
+"Adams Wind Generations, LLC",MN,Midwest,12,20.0,2011,0.000542,1.35,2.1
+AG Land 2,IA,Tornado Alley,1,1.6,2012,0.000535,1.33,1.0
+"Brahms Wind, LLC",NM,Rest of U.S.,12,19.8,2014,0.000535,1.33,7.2
+Iowa State Fair Wind Project,IA,Tornado Alley,1,0.7,2007,0.000535,1.33,1.0
+Sterling Phase I,NM,Rest of U.S.,13,29.9,2017,0.000535,1.33,6.1
+AG Land 4,IA,Tornado Alley,1,1.6,2012,0.000529,1.31,1.0
+JD Wind 8,TX,Tornado Alley,8,10.0,2009,0.000529,1.31,4.5
+Noble Bliss,NY,Rest of U.S.,67,100.5,2008,0.000529,1.31,17.7
+Patton Wind Farm,PA,Rest of U.S.,15,30.0,2012,0.000529,1.31,8.7
+Shaokatan Hills,MN,Midwest,18,11.9,1999,0.000529,1.31,4.4
+unknown Armstrong County,TX,Tornado Alley,2,0.0,2023,0.000529,1.31,2.1
+unknown Collins County,TX,Tornado Alley,2,0.0,2011,0.000529,1.31,0.9
+Dan's Mountain Wind,MD,Rest of U.S.,9,54.9,2025,0.000523,1.3,6.4
+Munnsville,NY,Rest of U.S.,23,34.5,2007,0.000523,1.3,8.9
+Shirley,WI,Midwest,8,20.0,2010,0.000523,1.3,3.2
+South Fork,MN,Midwest,6,13.8,2016,0.000523,1.3,2.0
+Woodward Mountain II,TX,Tornado Alley,115,75.9,2001,0.000523,1.3,14.9
+Agassiz Beach,MN,Midwest,3,2.0,2001,0.000516,1.28,2.2
+Geneseo Wind Farm,IL,Midwest,2,3.0,2009,0.000516,1.28,1.5
+Howard,NY,Rest of U.S.,27,55.4,2011,0.000516,1.28,17.3
+JD Wind VI,TX,Tornado Alley,8,10.0,2007,0.000516,1.28,2.2
+Orangeville Wind,NY,Rest of U.S.,58,94.0,2014,0.000516,1.28,14.7
+unknown Adams County,IA,Tornado Alley,1,0.0,2024,0.000516,1.28,0.9
+unknown Republic County,KS,Tornado Alley,1,0.0,2023,0.000516,1.28,1.0
+Bison Wind 4,ND,Rest of U.S.,64,204.8,2014,0.00051,1.27,23.8
+Central Community College-Hastings,NE,Tornado Alley,1,1.7,2016,0.00051,1.27,1.0
+Marshall,MN,Midwest,9,18.9,2008,0.00051,1.27,3.2
+Sandy Ridge,PA,Rest of U.S.,25,50.0,2012,0.00051,1.27,8.4
+South Dakota,SD,Tornado Alley,27,40.5,2003,0.00051,1.27,9.2
+Sunray I,TX,Tornado Alley,6,9.0,2009,0.00051,1.27,3.0
+Trent Mesa Repower,TX,Tornado Alley,16,27.2,2001,0.00051,1.27,4.8
+Farmer's,MN,Midwest,6,5.7,2004,0.000503,1.25,2.0
+Haviland Wind Project,OH,Midwest,3,4.5,2012,0.000503,1.25,1.7
+Holcim - Paulding Wind Project,OH,Midwest,3,4.5,2019,0.000503,1.25,1.7
+LLC 2,IL,Midwest,2,0.2,2012,0.000497,1.23,1.4
+Pinnebog,MI,Midwest,30,51.0,2016,0.000497,1.23,8.1
+August Wind Energy LLC,IA,Tornado Alley,1,1.8,2017,0.00049,1.22,1.0
+Cassadaga,NY,Rest of U.S.,37,125.5,2021,0.00049,1.22,12.3
+Brown County Wind Turbine,IL,Midwest,1,1.5,2011,0.000484,1.2,1.2
+Cedar Springs III,WY,Rest of U.S.,46,128.7,2020,0.000484,1.2,36.9
+City of Seward,NE,Tornado Alley,1,1.7,2017,0.000484,1.2,0.8
+Ringer Hill,PA,Rest of U.S.,14,39.9,2016,0.000484,1.2,7.0
+New Mexico Wind Energy Center,NM,Rest of U.S.,136,204.0,2003,0.000477,1.19,17.0
+unknown Lincoln County,NM,Rest of U.S.,615,0.0,2026,0.000477,1.19,242.4
+Lenox Municipal Utilities,IA,Tornado Alley,1,0.8,2003,0.000471,1.17,1.0
+Minden Wind Park,MI,Midwest,20,32.0,2012,0.000471,1.17,4.9
+Neppel Wind Power Project,IA,Tornado Alley,1,1.5,2004,0.000471,1.17,1.5
+Rock Aetna,MN,Midwest,8,21.8,2022,0.000471,1.17,2.7
+Story City Wind,IA,Tornado Alley,1,1.5,2011,0.000471,1.17,0.9
+Woodward Mountain I,TX,Tornado Alley,123,81.2,2001,0.000471,1.17,21.0
+Apogee Stadium Wind,TX,Tornado Alley,3,0.3,2012,0.000465,1.15,1.6
+Birch Power LLC,IA,Tornado Alley,1,1.8,2017,0.000465,1.15,0.9
+Sandy Ridge 2,PA,Rest of U.S.,15,87.6,2023,0.000465,1.15,7.7
+unknown Allegany County,NY,Rest of U.S.,33,0.0,2024,0.000465,1.15,14.9
+Baron Winds II,NY,Rest of U.S.,26,117.0,2025,0.000458,1.14,15.4
+unknown Cattaraugus County,NY,Rest of U.S.,32,0.0,,0.000458,1.14,16.4
+High Plains,WY,Rest of U.S.,66,122.1,2009,0.000452,1.12,12.4
+Missouri River Energy Services (MRES),MN,Midwest,6,5.5,2003,0.000452,1.12,1.9
+Tholen & Petersen,MN,Midwest,8,13.2,2005,0.000452,1.12,3.2
+Top of the World,WY,Rest of U.S.,110,200.2,2010,0.000452,1.12,34.5
+unknown Harvey County,KS,Tornado Alley,1,0.0,2013,0.000452,1.12,0.8
+unknown Kossuth County,IA,Tornado Alley,1,0.0,2020,0.000452,1.12,1.1
+Buffalo Gap 3,TX,Tornado Alley,12,27.6,2008,0.000445,1.11,4.2
+Cross Winds Energy Park II,MI,Midwest,19,43.7,2018,0.000445,1.11,5.1
+Hoosac,MA,Rest of U.S.,19,28.5,2012,0.000445,1.11,6.5
+JD Wind 11,TX,Tornado Alley,8,10.0,2009,0.000445,1.11,2.7
+Cisco,MN,Midwest,4,8.4,2008,0.000439,1.09,1.7
+Deerfield Wind,VT,Rest of U.S.,15,30.0,2017,0.000439,1.09,6.4
+Forward,PA,Rest of U.S.,14,29.4,2008,0.000439,1.09,6.5
+Helena Wind,TX,Tornado Alley,66,264.0,2022,0.000439,1.09,35.7
+Mason City Wind,IA,Tornado Alley,3,7.9,2020,0.000439,1.09,1.7
+Richland Community College,IL,Midwest,1,0.1,2009,0.000439,1.09,1.1
+Whirlpool Corporation - Greenville Wind Farm,OH,Midwest,3,4.5,2018,0.000439,1.09,1.7
+Baron Winds I,NY,Rest of U.S.,32,121.8,2023,0.000432,1.07,14.6
+Bear Creek,PA,Rest of U.S.,12,24.0,2006,0.000432,1.07,8.1
+Cloud County Community College,KS,Tornado Alley,2,0.2,2010,0.000432,1.07,0.9
+Eldora-New Providence Schools,IA,Tornado Alley,1,0.8,2002,0.000432,1.07,1.0
+Moorhead,MN,Midwest,2,1.5,2001,0.000432,1.07,2.1
+Peyton Creek,TX,Tornado Alley,48,151.2,2020,0.000432,1.07,9.1
+Thunder Spirit,ND,Rest of U.S.,43,107.5,2015,0.000432,1.07,21.7
+Clark Thompson 1,IA,Tornado Alley,1,0.9,2009,0.000426,1.06,0.8
+Eight Point Wind,NY,Rest of U.S.,24,111.0,2023,0.000426,1.06,14.0
+Forest City High School,IA,Tornado Alley,1,0.6,1999,0.000426,1.06,1.2
+Mason Wind LLC Fairbank,IA,Tornado Alley,3,6.0,2017,0.000426,1.06,2.0
+CR Holland Crane Service,IA,Tornado Alley,1,0.1,2017,0.000419,1.04,1.2
+GobNob,IL,Midwest,1,0.9,2009,0.000419,1.04,0.9
+North Shaokatan Wind Farm,MN,Midwest,18,11.9,2000,0.000419,1.04,3.5
+Cedar Springs IV,WY,Rest of U.S.,73,392.8,2025,0.000413,1.03,31.5
+High Plains Tech Center,OK,Tornado Alley,1,0.1,2010,0.000413,1.03,0.5
+MinWind I & II,MN,Midwest,4,3.8,2002,0.000413,1.03,2.2
+TAC-Distributed Wind,IL,Midwest,1,0.0,2017,0.000413,1.03,1.2
+Fairmont Wind (SMMPA),MN,Midwest,2,3.3,2004,0.000406,1.01,1.3
+Mason Wind LLC Dyersville,IA,Tornado Alley,3,6.0,2017,0.000406,1.01,1.7
+Wilton Wind Farm,ND,Rest of U.S.,33,52.3,2006,0.000406,1.01,9.6
+Dunlap,WY,Rest of U.S.,74,136.9,2010,0.0004,1.0,28.0
+MUTI,IL,Midwest,1,0.1,2010,0.0004,1.0,1.1
+unknown Neosho County,KS,Tornado Alley,1,0.0,,0.0004,1.0,0.7
+Deerfield II Wind project,MI,Midwest,21,112.0,2023,0.000394,0.98,6.5
+Heartland Community College,IL,Midwest,1,1.6,2012,0.000394,0.98,1.0
+JD Wind Phase V,TX,Tornado Alley,8,10.0,2006,0.000394,0.98,1.7
+Laurel Hill,PA,Rest of U.S.,30,69.0,2012,0.000394,0.98,11.6
+Porta High School,IL,Midwest,1,0.6,2009,0.000394,0.98,0.8
+Zephyr Wind Project 2.0,OH,Midwest,3,4.5,2019,0.000394,0.98,1.7
+unknown Castro County,TX,Tornado Alley,3,0.0,2025,0.000394,0.98,2.4
+Arkwright Summit,NY,Rest of U.S.,36,78.4,2018,0.000387,0.96,9.7
+Cloud Power,KS,Tornado Alley,1,0.1,2010,0.000387,0.96,0.8
+JD Wind 9,TX,Tornado Alley,7,8.8,2008,0.000387,0.96,2.3
+Ralls Wind Farm,TX,Tornado Alley,5,10.0,2011,0.000387,0.96,2.1
+Titan I,SD,Tornado Alley,10,25.0,2009,0.000387,0.96,7.0
+Willmar,MN,Midwest,2,4.0,2009,0.000387,0.96,1.8
+unknown Madison County,NE,Tornado Alley,1,0.0,2011,0.000387,0.96,0.8
+Corn Plus,MN,Midwest,2,4.2,2008,0.000381,0.95,1.5
+Tippecanoe Valley School Corporation,IN,Midwest,1,0.9,2011,0.000381,0.95,1.2
+Wolf,MN,Midwest,5,6.2,2006,0.000381,0.95,1.6
+Aurora County Wind,SD,Tornado Alley,9,20.7,2018,0.000374,0.93,6.4
+Aurora Wind,ND,Rest of U.S.,71,298.8,2021,0.000374,0.93,15.3
+Cooper Farms,OH,Midwest,2,3.0,2012,0.000374,0.93,1.3
+Rocksprings,TX,Tornado Alley,69,149.3,2017,0.000374,0.93,30.0
+unknown Pecos County,TX,Tornado Alley,17,0.0,2020,0.000374,0.93,7.3
+Fenner Wind Power Project,NY,Rest of U.S.,19,28.5,2001,0.000368,0.92,6.5
+Northwestern School Corporation,IN,Midwest,1,0.9,2012,0.000368,0.92,1.4
+unknown Cherokee County,IA,Tornado Alley,1,0.0,2015,0.000368,0.92,0.9
+Apple Blossom,MI,Midwest,29,100.0,2017,0.000361,0.9,4.3
+Happy Jack,WY,Rest of U.S.,14,29.4,2008,0.000361,0.9,4.5
+unknown Mercer County,KY,Rest of U.S.,1,0.0,,0.000361,0.9,1.1
+Arends Brothers,IL,Midwest,1,0.1,2009,0.000355,0.88,1.0
+Blue Breezes I & II,MN,Midwest,2,2.5,2006,0.000355,0.88,1.4
+Galactic Wind,WI,Midwest,6,9.9,2012,0.000355,0.88,2.1
+New London,IA,Tornado Alley,1,1.5,2011,0.000355,0.88,1.2
+REG Juhl Glenville Wind Project,MN,Midwest,1,2.5,2020,0.000355,0.88,1.2
+Wildcat Wind Project,NM,Rest of U.S.,13,27.3,2012,0.000355,0.88,4.2
+Wind Walkers,IA,Tornado Alley,1,1.6,2011,0.000355,0.88,1.2
+unknown McLean County,IL,Midwest,1,2.8,2023,0.000355,0.88,0.9
+unknown Sandusky County,OH,Midwest,4,0.1,2023,0.000355,0.88,1.5
+Roeder Farms,IA,Tornado Alley,1,1.6,2011,0.000348,0.87,1.2
+CED Manchester Wind,IA,Tornado Alley,3,7.9,2022,0.000342,0.85,1.4
+Carleton College,MN,Midwest,2,3.2,2011,0.000342,0.85,1.7
+Maple Ridge (Lowville),NY,Rest of U.S.,82,135.3,2005,0.000342,0.85,15.9
+Sustainable Technologies Museum (Turbine Adam),IL,Midwest,1,2.5,2007,0.000342,0.85,1.1
+Bison Wind 3,ND,Rest of U.S.,35,105.0,2012,0.000335,0.84,14.9
+Cooper Farms Amendment,OH,Midwest,1,1.5,2012,0.000335,0.84,1.2
+Fair Wind,MD,Rest of U.S.,12,30.0,2015,0.000335,0.84,4.9
+Harvest Wind Farm,MI,Midwest,75,151.7,2009,0.000335,0.84,12.9
+Iowa Lakes Community College,IA,Tornado Alley,1,1.6,2005,0.000335,0.84,1.1
+Locust Ridge,PA,Rest of U.S.,13,26.0,2006,0.000335,0.84,6.0
+Norgaard (7 Projects),MN,Midwest,7,8.8,2006,0.000335,0.84,2.8
+Pigeon Creek,IL,Midwest,1,0.9,2009,0.000335,0.84,0.8
+Pioneer Wind Park,WY,Rest of U.S.,46,85.1,2016,0.000335,0.84,35.7
+Rosiere Wind Farm,WI,Midwest,17,11.2,1999,0.000335,0.84,3.3
+Sentral Community School,IA,Tornado Alley,1,0.1,1995,0.000335,0.84,0.9
+The City of Union City,IN,Midwest,1,1.0,2010,0.000335,0.84,1.3
+Ball Hill Wind,NY,Rest of U.S.,25,107.5,2023,0.000329,0.82,8.3
+Big Level,PA,Rest of U.S.,25,90.0,2019,0.000329,0.82,8.8
+LLC 1,IL,Midwest,1,0.0,2011,0.000329,0.82,0.9
+Wind Vision,IA,Tornado Alley,1,0.9,2008,0.000329,0.82,1.3
+Spirit Lake,IA,Tornado Alley,2,1.0,2001,0.000323,0.8,1.0
+unknown Cuming County,NE,Tornado Alley,1,0.0,2019,0.000323,0.8,0.8
+unknown Macon County,IL,Midwest,1,0.0,,0.000323,0.8,0.8
+Berkshire Wind,MA,Rest of U.S.,10,15.0,2011,0.000316,0.79,4.6
+Ekola Flats,WY,Rest of U.S.,51,199.3,2020,0.000316,0.79,32.6
+Lakota Wind,MN,Midwest,2,1.9,2005,0.000316,0.79,1.0
+Oliver II,ND,Rest of U.S.,32,51.2,2007,0.000316,0.79,10.6
+Sherbino I,TX,Tornado Alley,50,150.0,2008,0.000316,0.79,12.6
+Somerset,PA,Rest of U.S.,6,9.0,2001,0.000316,0.79,4.4
+Zephyr Wind Project,OH,Midwest,3,4.5,2015,0.000316,0.79,1.4
+unknown Benton County,IN,Midwest,1,0.0,2023,0.000316,0.79,1.1
+unknown Gentry County,MO,Midwest,1,0.0,2024,0.000316,0.79,0.8
+unknown White County,IN,Midwest,1,0.0,2021,0.000316,0.79,1.0
+Oliver County Wind Energy Center,ND,Rest of U.S.,22,50.6,2006,0.00031,0.77,10.4
+Traer Wind,IA,Tornado Alley,1,1.5,2011,0.00031,0.77,0.9
+unknown Palo Alto County,IA,Tornado Alley,1,0.0,2015,0.00031,0.77,0.8
+Antrim,NH,Rest of U.S.,9,28.8,2019,0.000303,0.76,3.6
+Honda Plant,OH,Midwest,2,3.4,2013,0.000303,0.76,1.3
+Method Manufacturing Plant,IL,Midwest,1,0.6,2015,0.000303,0.76,1.1
+Rock Creek Wind Energy Center I,WY,Rest of U.S.,32,195.2,2025,0.000303,0.76,8.3
+St. Cloud VA Medical Center,MN,Midwest,1,0.6,2011,0.000303,0.76,1.5
+Trondhjem (Wind-Solar Hybrid),MN,Midwest,1,2.3,2018,0.000303,0.76,1.1
+Upper Scioto Valley School,OH,Midwest,2,0.2,2009,0.000303,0.76,1.3
+Whirlpool Corp. Marion Wind Farm,OH,Midwest,3,4.5,2017,0.000303,0.76,1.4
+Brule County Wind,SD,Tornado Alley,9,20.7,2018,0.000297,0.74,5.0
+Cannon 1,IA,Tornado Alley,1,0.9,2009,0.000297,0.74,1.0
+Kirkwood Community College,IA,Tornado Alley,1,2.5,2012,0.000297,0.74,0.8
+Number Three Wind Farm,NY,Rest of U.S.,27,99.5,2023,0.000297,0.74,12.8
+Sibley Wind Farm,IA,Tornado Alley,2,1.2,1997,0.000297,0.74,1.2
+unknown Buena Vista County,IA,Tornado Alley,1,0.0,,0.000297,0.74,0.9
+unknown Cass County,ND,Rest of U.S.,1,0.0,2011,0.000297,0.74,1.4
+Bureau Valley School District,IL,Midwest,1,0.7,2004,0.00029,0.72,0.8
+Lempster,NH,Rest of U.S.,12,24.0,2008,0.00029,0.72,3.4
+Nobles Cooperative Electric,MN,Midwest,1,2.1,2008,0.00029,0.72,1.1
+Roaring Brook Wind,NY,Rest of U.S.,20,79.7,2021,0.00029,0.72,8.0
+Sunflower,ND,Rest of U.S.,52,104.0,2016,0.00029,0.72,22.4
+Waverly III (Skeets 4),IA,Tornado Alley,1,0.9,2001,0.00029,0.72,1.0
+AMP-Ohio/Green Mountain Energy Wind Farm,OH,Midwest,2,3.6,2004,0.000284,0.71,1.1
+Cannon II,IA,Tornado Alley,1,0.9,2012,0.000284,0.71,0.9
+Sherrard High School,IL,Midwest,1,0.6,2009,0.000284,0.71,0.9
+Silver Sage,WY,Rest of U.S.,20,42.0,2009,0.000284,0.71,3.6
+Woodstock Hills Repower,MN,Midwest,4,9.2,2018,0.000284,0.71,1.6
+East Ridge,MN,Midwest,8,10.0,2006,0.000277,0.69,1.6
+South Dakota Wind Partners,SD,Tornado Alley,7,10.5,2011,0.000277,0.69,4.7
+Western Plains/Smokey Hills Energy,KS,Tornado Alley,1,2.7,2021,0.000277,0.69,0.8
+unknown Hansford County,TX,Tornado Alley,1,0.0,2013,0.000277,0.69,1.0
+unknown Olmsted County,MN,Midwest,2,0.0,2023,0.000277,0.69,1.1
+Chestnut Flats,PA,Rest of U.S.,19,38.0,2011,0.000271,0.68,4.5
+Copenhagen,NY,Rest of U.S.,40,80.0,2018,0.000271,0.68,13.9
+Desert Sky Repower,TX,Tornado Alley,15,27.3,2001,0.000271,0.68,5.1
+Hometown WindPower Chaska,MN,Midwest,1,0.2,2010,0.000271,0.68,1.3
+Mill Run Windpower LLC,PA,Rest of U.S.,10,15.0,2001,0.000271,0.68,3.7
+Mountain Lake Wind,MN,Midwest,1,1.2,2007,0.000271,0.68,1.1
+Osage Utilities,IA,Tornado Alley,1,1.5,2009,0.000271,0.68,1.1
+Randolph Eastern School Corporation,IN,Midwest,1,1.0,2010,0.000271,0.68,1.0
+Rock County Wind Fuel Project,MN,Midwest,2,5.0,2020,0.000271,0.68,1.6
+TJ Automation,OH,Midwest,1,0.1,2010,0.000271,0.68,0.9
+Time Factory Wind,IN,Midwest,1,0.1,2008,0.000271,0.68,1.1
+unknown Botetourt County,VA,Rest of U.S.,13,0.0,,0.000271,0.68,5.2
+unknown Johnson County 3,MO,Midwest,1,0.0,2010,0.000271,0.68,1.0
+Casa Mesa,NM,Rest of U.S.,21,50.9,2018,0.000265,0.66,9.4
+Glenrock,WY,Rest of U.S.,66,119.3,2008,0.000265,0.66,20.2
+Seven Mile Hill I & II,WY,Rest of U.S.,79,145.1,2008,0.000265,0.66,27.3
+University of MN -- Morris,MN,Midwest,2,3.3,2011,0.000265,0.66,1.7
+Valfilm Wind,OH,Midwest,2,3.0,2018,0.000265,0.66,1.1
+unknown Watonwan County,MN,Midwest,1,0.0,2013,0.000265,0.66,1.2
+Glen Ullin Energy Center (Clean Energy 1),ND,Rest of U.S.,43,106.7,2019,0.000258,0.64,19.9
+Great River Energy Headquarters,MN,Midwest,1,0.2,2008,0.000258,0.64,1.2
+Lindahl,ND,Rest of U.S.,75,150.0,2017,0.000258,0.64,15.9
+Shenandoah School Corporation,IN,Midwest,1,0.9,2013,0.000258,0.64,1.0
+Sibley Hills,IA,Tornado Alley,1,0.7,2003,0.000258,0.64,1.1
+Valley View,MN,Midwest,5,10.0,2011,0.000258,0.64,1.5
+West Pipestone (Maiden Winds),MN,Midwest,5,8.2,2004,0.000258,0.64,1.5
+Zachary Ridge,IA,Tornado Alley,2,4.0,2010,0.000258,0.64,1.1
+Eolos,MN,Midwest,1,2.5,2011,0.000252,0.63,1.3
+Federated Rural Electric,MN,Midwest,1,2.1,2008,0.000252,0.63,0.8
+Red Lake Falls,MN,Midwest,2,4.6,2020,0.000252,0.63,1.5
+Redwood Falls (SMMPA),MN,Midwest,2,3.3,2005,0.000252,0.63,1.4
+Whirlpool Corp. Ottawa Wind Farm,OH,Midwest,1,1.5,2017,0.000252,0.63,1.0
+Winchester,IN,Midwest,1,0.8,2014,0.000252,0.63,0.9
+unknown Carbon County,WY,Rest of U.S.,25,0.0,2020,0.000252,0.63,10.7
+Bowling Green Municipal,OH,Midwest,2,3.6,2003,0.000245,0.61,1.0
+Byers Auto,OH,Midwest,1,0.1,2010,0.000245,0.61,1.3
+Pettisville Local Schools,OH,Midwest,1,0.8,2012,0.000245,0.61,0.9
+Beech Ridge II,WV,Rest of U.S.,20,56.2,2020,0.000239,0.59,6.9
+Campbell Hill,WY,Rest of U.S.,66,99.0,2009,0.000239,0.59,79.8
+Hometown WindPower Faribault,MN,Midwest,1,0.2,2010,0.000239,0.59,1.2
+Testa Produce,IL,Midwest,1,0.8,2011,0.000239,0.59,0.8
+UL Advanced Wind Turbine Test Facility,TX,Tornado Alley,2,3.7,2018,0.000239,0.59,1.3
+unknown Nobles County,MN,Midwest,1,0.0,2023,0.000239,0.59,1.0
+Don Sneve Wind Farms,MN,Midwest,1,0.9,2003,0.000232,0.58,1.0
+Lubbock Wind Ranch,TX,Tornado Alley,3,7.5,2010,0.000232,0.58,1.6
+"Metro Wind, LLC",MN,Midwest,1,0.7,2001,0.000232,0.58,1.3
+Northern Divide (Burke),ND,Rest of U.S.,74,193.2,2020,0.000232,0.58,12.3
+University of Toledo Wind Turbine,OH,Midwest,1,0.1,2009,0.000232,0.58,1.0
+Whirlpool Corp. Findlay Wind Farm,OH,Midwest,2,3.0,2015,0.000232,0.58,1.0
+Big Turtle II,MI,Midwest,14,29.4,2016,0.000226,0.56,3.7
+DH Blattner Headquarters,MN,Midwest,1,0.1,2009,0.000226,0.56,0.9
+Indian Mesa / Aeolus,TX,Tornado Alley,1,3.0,2003,0.000226,0.56,1.0
+Little Cedar,IA,Tornado Alley,1,1.5,2011,0.000226,0.56,0.9
+McKinley Wind Park,MI,Midwest,9,14.4,2012,0.000226,0.56,3.7
+North Newton School Corporation,IN,Midwest,1,0.9,2012,0.000226,0.56,0.7
+unknown Oldham County,TX,Tornado Alley,2,0.0,2019,0.000226,0.56,1.3
+Sand Bluff,TX,Tornado Alley,4,8.0,2007,0.000219,0.55,1.9
+American Windmill Museum,TX,Tornado Alley,1,0.7,2005,0.000213,0.53,1.3
+Evansville WWTP,WI,Midwest,1,0.1,2010,0.000213,0.53,1.1
+Hometown WindPower Brownton,MN,Midwest,1,0.2,2010,0.000213,0.53,1.0
+Minnesota Wind Share,MN,Midwest,3,5.4,2006,0.000213,0.53,1.2
+Turbine EVE,IL,Midwest,1,2.5,2012,0.000213,0.53,0.8
+Velva Wind Farm,ND,Rest of U.S.,17,11.2,2006,0.000213,0.53,4.7
+WTAMU,TX,Tornado Alley,1,0.1,,0.000213,0.53,1.1
+West Central School Corporation,IN,Midwest,1,0.9,2012,0.000213,0.53,0.7
+Archbold Local Schools Wind Turbine,OH,Midwest,1,0.8,2012,0.000206,0.51,0.7
+Arnold Wind Farm,MN,Midwest,1,1.6,2005,0.000206,0.51,0.9
+Forest Creek Wind Project,TX,Tornado Alley,3,6.9,2006,0.000206,0.51,1.8
+Harpster Wind,OH,Midwest,1,1.5,2016,0.000206,0.51,0.9
+Hometown WindPower North St. Paul,MN,Midwest,1,0.2,2010,0.000206,0.51,1.0
+Hometown WindPower Shakopee,MN,Midwest,1,0.2,2010,0.000206,0.51,1.0
+McFadden Ridge,WY,Rest of U.S.,19,35.1,2009,0.000206,0.51,5.7
+Tjaden Farms,IA,Tornado Alley,1,0.5,2006,0.000206,0.51,0.8
+unknown Chickasaw County,IA,Tornado Alley,1,0.0,,0.000206,0.51,1.0
+Anderson Wind Project,NM,Rest of U.S.,8,14.9,2014,0.0002,0.5,3.7
+Big Windy,IL,Midwest,1,0.1,2009,0.0002,0.5,0.6
+Burco Farm & Feed,IA,Tornado Alley,1,0.1,2010,0.0002,0.5,0.9
+Hometown WindPower Winthrop,MN,Midwest,1,0.2,2010,0.0002,0.5,1.0
+Mountain Peak Special Utility District,TX,Tornado Alley,1,0.1,2010,0.0002,0.5,0.7
+Thunder Spirit II,ND,Rest of U.S.,16,48.0,2018,0.0002,0.5,10.0
+Uilk Wind Farm,MN,Midwest,3,4.5,2009,0.0002,0.5,1.2
+Wing River Wind,MN,Midwest,1,2.5,2007,0.0002,0.5,1.1
+Wynford Local Schools,OH,Midwest,2,0.1,2011,0.0002,0.5,0.9
+unknown Kent County,TX,Tornado Alley,2,0.0,2012,0.0002,0.5,1.4
+Kas Farms,MN,Midwest,2,1.5,2001,0.000194,0.48,1.1
+Marsh Hill,NY,Rest of U.S.,10,16.2,2014,0.000194,0.48,6.5
+unknown Crosby County,TX,Tornado Alley,1,0.0,2025,0.000194,0.48,1.1
+unknown Red Willow County,NE,Tornado Alley,1,0.0,2013,0.000194,0.48,1.1
+unknown Young County 1,TX,Tornado Alley,1,0.0,2011,0.000194,0.48,0.8
+Bison Wind 2,ND,Rest of U.S.,34,102.0,2012,0.000187,0.47,14.4
+Cashton Greens,WI,Midwest,2,5.0,2012,0.000187,0.47,1.2
+Clay High School,OH,Midwest,1,0.9,2012,0.000187,0.47,0.8
+Other World Computing,IL,Midwest,1,0.5,2009,0.000187,0.47,0.8
+unknown Limestone County,TX,Tornado Alley,1,0.0,2023,0.000187,0.47,1.1
+unknown Newton County,IN,Midwest,1,0.0,,0.000187,0.47,0.6
+unknown Renville County,MN,Midwest,1,0.0,2020,0.000187,0.47,1.0
+GL Wind,MN,Midwest,2,5.0,2011,0.000181,0.45,1.1
+Hometown WindPower Arlington,MN,Midwest,1,0.2,2010,0.000181,0.45,0.9
+Lac qui Parle Valley School,MN,Midwest,1,0.2,1997,0.000181,0.45,1.2
+Wausau High School,WI,Midwest,1,0.1,2009,0.000181,0.45,0.9
+Big Turtle,MI,Midwest,10,20.0,2014,0.000174,0.43,2.9
+Horse Hollow Expansion,TX,Tornado Alley,2,3.0,2017,0.000174,0.43,1.6
+MUTI Wind Turbine,IL,Midwest,1,0.1,2010,0.000174,0.43,0.5
+St. Olaf College,MN,Midwest,1,1.6,2006,0.000174,0.43,0.9
+unknown Dickey County,ND,Rest of U.S.,2,0.0,2019,0.000174,0.43,1.6
+unknown Sherburne County,MN,Midwest,1,0.0,2020,0.000174,0.43,1.0
+Crisfield Waste Water Treatment Plant,MD,Rest of U.S.,1,0.8,2017,0.000168,0.42,0.9
+Green Mountain Power,VT,Rest of U.S.,11,6.0,1997,0.000168,0.42,2.5
+Wilmont Hills,MN,Midwest,1,1.5,2001,0.000168,0.42,0.7
+unknown Yuma County,CO,Rest of U.S.,2,0.0,2016,0.000168,0.42,2.2
+Granite Reliable Power,NH,Rest of U.S.,33,99.0,2012,0.000161,0.4,5.9
+Kalamazoo Valley Community College,MI,Midwest,1,0.0,,0.000161,0.4,0.8
+Madison Windpower,NY,Rest of U.S.,7,11.6,2000,0.000161,0.4,2.6
+Olsen Farms,MN,Midwest,2,1.5,2001,0.000161,0.4,1.0
+unknown Gratiot County,MI,Midwest,3,0.0,2020,0.000161,0.4,2.5
+Groton,NH,Rest of U.S.,24,48.0,2012,0.000155,0.39,4.4
+Karankawa,TX,Tornado Alley,124,307.5,2019,0.000155,0.39,32.0
+Winona,MN,Midwest,1,0.8,2011,0.000155,0.39,1.0
+unknown Montgomery County,NY,Rest of U.S.,2,0.0,2017,0.000155,0.39,2.3
+unknown Washington County,ME,Rest of U.S.,4,0.0,2024,0.000155,0.39,3.1
+Hometown WindPower Anoka,MN,Midwest,1,0.2,2010,0.000148,0.37,0.8
+Margaretta Elementary School,OH,Midwest,1,0.1,2010,0.000148,0.37,0.8
+NREL - NWTC,CO,Rest of U.S.,6,7.1,2011,0.000148,0.37,1.8
+White Earth Tribe,MN,Midwest,1,0.8,2018,0.000148,0.37,0.7
+Bellevue High School,OH,Midwest,1,0.1,2010,0.000142,0.35,0.7
+Case Western University,OH,Midwest,3,1.3,2012,0.000142,0.35,1.8
+Cranell,TX,Tornado Alley,100,220.0,2020,0.000142,0.35,20.1
+Elkhorn Valley (La Grande),OR,Rest of U.S.,59,97.3,2007,0.000142,0.35,9.7
+NEXGEN,OH,Midwest,1,0.1,2010,0.000142,0.35,1.2
+unknown Clearfield County,PA,Rest of U.S.,3,0.0,2025,0.000142,0.35,2.3
+unknown Garden County,NE,Tornado Alley,1,0.0,2011,0.000142,0.35,1.5
+unknown Nolan County,TX,Tornado Alley,1,0.0,2018,0.000142,0.35,1.3
+Anacacho,TX,Tornado Alley,55,99.0,2012,0.000135,0.34,12.1
+Hometown WindPower Buffalo,MN,Midwest,1,0.2,2010,0.000135,0.34,0.6
+Luther College,IA,Tornado Alley,1,1.6,2011,0.000135,0.34,0.7
+SC Johnson Waxdale Plant,WI,Midwest,2,3.0,2012,0.000135,0.34,0.9
+Suzlon Project VII,TX,Tornado Alley,2,4.2,2011,0.000135,0.34,0.8
+unknown Griggs County,ND,Rest of U.S.,2,0.0,2012,0.000135,0.34,0.8
+Bison Wind 1B,ND,Rest of U.S.,9,27.0,2012,0.000129,0.32,4.3
+Erie Industrial Park,OH,Midwest,1,0.9,2014,0.000129,0.32,0.7
+Hilltop Power,MN,Midwest,1,2.0,2009,0.000129,0.32,0.8
+Lakeshore Technical College,WI,Midwest,3,0.1,2010,0.000129,0.32,0.9
+Lamar Municipal,CO,Rest of U.S.,4,6.0,2004,0.000129,0.32,1.7
+Shane Colwell,MN,Midwest,1,0.8,2006,0.000129,0.32,1.1
+Lakeview Ridge,MN,Midwest,1,0.9,2001,0.000123,0.31,1.2
+Lincoln County,MN,Midwest,1,0.9,2003,0.000123,0.31,1.2
+"NedPower Mount Storm, Phase II",WV,Rest of U.S.,2,4.0,2008,0.000123,0.31,1.8
+unknown Pipestone County,MN,Midwest,1,0.0,2018,0.000123,0.31,0.7
+Blackjack Creek,TX,Tornado Alley,50,240.0,2022,0.000116,0.29,19.9
+Hasslebach Meats,OH,Midwest,1,0.1,2010,0.000116,0.29,0.9
+JJN Wind Farm,MN,Midwest,1,1.5,2004,0.000116,0.29,1.0
+Port of Milwaukee,WI,Midwest,1,0.1,2012,0.000116,0.29,0.8
+Shaokatan Power Partners,MN,Midwest,2,1.6,2003,0.000116,0.29,1.0
+unknown Lincoln County 1,MN,Midwest,1,0.0,,0.000116,0.29,1.0
+Bison Wind 1A,ND,Rest of U.S.,16,36.8,2010,0.00011,0.27,3.7
+Minnkota Power Cooperative,ND,Rest of U.S.,1,0.9,2002,0.00011,0.27,0.9
+New York State Thruway Authority,NY,Rest of U.S.,4,1.1,2015,0.00011,0.27,2.8
+Rock River I Repowering,WY,Rest of U.S.,19,53.6,2024,0.00011,0.27,3.0
+Talbot County DPW,MD,Rest of U.S.,3,0.3,2010,0.00011,0.27,1.0
+unknown Oneida County,NY,Rest of U.S.,2,0.0,2017,0.00011,0.27,1.9
+unknown Quay County,NM,Rest of U.S.,1,0.0,2024,0.00011,0.27,2.1
+unknown Virginia Beach city,VA,Rest of U.S.,2,0.0,2024,0.00011,0.27,0.6
+unknown Wyoming County,NY,Rest of U.S.,7,0.0,2016,0.00011,0.27,3.7
+Big Spring II,TX,Tornado Alley,3,5.8,1999,0.000103,0.26,0.9
+Huron Schools,OH,Midwest,1,0.1,2010,0.000103,0.26,0.8
+Lake Winds,MI,Midwest,56,100.8,2012,0.000103,0.26,18.8
+Wind Colebrook South,CT,Rest of U.S.,2,5.7,2015,0.000103,0.26,1.4
+Wray School District,CO,Rest of U.S.,1,0.9,2008,0.000103,0.26,1.4
+unknown Hooker County,NE,Tornado Alley,1,0.0,2010,0.000103,0.26,1.3
+Berkshire Wind Power Project Phase II,MA,Rest of U.S.,2,4.6,2019,9.7e-05,0.24,1.4
+Boyce Dairy Farm,OH,Midwest,1,0.1,2010,9.7e-05,0.24,1.4
+Diamond Willow Wind,MT,Rest of U.S.,12,18.0,2008,9.7e-05,0.24,9.3
+El Algodon Alto Wind Farm,TX,Tornado Alley,91,200.2,2022,9.7e-05,0.24,20.0
+Fairbanks Wind Park,MI,Midwest,20,69.0,2022,9.7e-05,0.24,4.9
+Holiday Hill Community Wind,MA,Rest of U.S.,2,5.0,2019,9.7e-05,0.24,1.3
+Lacy Creek,TX,Tornado Alley,1,2.5,2022,9.7e-05,0.24,1.1
+"NedPower Mount Storm, Phase I",WV,Rest of U.S.,1,2.0,2008,9.7e-05,0.24,1.4
+New England Tech,RI,Rest of U.S.,2,0.2,2009,9.7e-05,0.24,1.4
+Steel Winds II,NY,Rest of U.S.,6,15.0,2012,9.7e-05,0.24,2.7
+Woodstock Municipal Wind,MN,Midwest,1,0.8,2010,9.7e-05,0.24,0.6
+unknown Deaf Smith County,TX,Tornado Alley,1,0.0,,9.7e-05,0.24,0.5
+unknown Manitowoc County,WI,Midwest,1,0.0,2023,9.7e-05,0.24,0.7
+unknown Watauga County,NC,Rest of U.S.,2,0.0,2024,9.7e-05,0.24,1.3
+Chapman Ranch,TX,Tornado Alley,81,249.1,2017,9e-05,0.23,67.0
+"Department of Correction, NCCI Gardner",MA,Rest of U.S.,2,3.3,2011,9e-05,0.23,0.9
+NORESCO,TX,Tornado Alley,1,0.1,2009,9e-05,0.23,0.8
+Stoney Corners III,MI,Midwest,10,20.8,2011,9e-05,0.23,3.1
+Texas Tech - Nolan,TX,Tornado Alley,1,2.0,2008,9e-05,0.23,0.8
+unknown Lea County,NM,Rest of U.S.,1,0.0,,9e-05,0.23,1.4
+unknown Orleans County,NY,Rest of U.S.,6,0.0,,9e-05,0.23,2.4
+Baffin,TX,Tornado Alley,101,202.0,2015,8.4e-05,0.21,53.9
+Bison 1B (2011),ND,Rest of U.S.,7,21.0,2011,8.4e-05,0.21,2.8
+Cedar Hills,ND,Rest of U.S.,13,19.5,2010,8.4e-05,0.21,4.3
+Clearwater Wind East,MT,Rest of U.S.,74,205.4,2023,8.4e-05,0.21,53.1
+Dry Lake,AZ,Rest of U.S.,30,63.0,2009,8.4e-05,0.21,22.4
+Elsinore,TX,Tornado Alley,1,0.0,2006,8.4e-05,0.21,0.7
+Princeton Municipal Light and Water Plant,MA,Rest of U.S.,2,3.0,2009,8.4e-05,0.21,0.8
+unknown Converse County,WY,Rest of U.S.,2,0.0,2020,8.4e-05,0.21,6.4
+unknown Lorain County,OH,Midwest,2,0.0,2015,8.4e-05,0.21,0.7
+Aurora Wal-Mart,CO,Rest of U.S.,1,0.1,2005,7.7e-05,0.19,0.9
+Chamberlain Wind Project,SD,Tornado Alley,2,2.6,2001,7.7e-05,0.19,1.5
+City of Howard Wind Turbines,SD,Tornado Alley,2,0.2,2001,7.7e-05,0.19,0.8
+"Foote Creek II, III, IV Repowering",WY,Rest of U.S.,11,46.2,2023,7.7e-05,0.19,2.1
+Jersey Atlantic Wind Farm,NJ,Rest of U.S.,5,7.5,2005,7.7e-05,0.19,0.8
+Turtle Mountain College,ND,Rest of U.S.,1,0.7,2008,7.7e-05,0.19,1.0
+WED Coventry 6,RI,Rest of U.S.,3,4.5,2016,7.7e-05,0.19,1.5
+unknown Codington County,SD,Tornado Alley,1,0.0,2011,7.7e-05,0.19,0.9
+Gaines Cavern Wind Project,TX,Tornado Alley,1,2.0,2012,7.1e-05,0.18,0.7
+Glenrock III,WY,Rest of U.S.,26,45.6,2009,7.1e-05,0.18,5.4
+Hometown WindPower East Grand Forks,MN,Midwest,1,0.2,2010,7.1e-05,0.18,0.5
+Papalote Creek,TX,Tornado Alley,109,179.8,2009,7.1e-05,0.18,46.0
+Penescal II,TX,Tornado Alley,84,201.6,2010,7.1e-05,0.18,45.6
+Pick-a-Part Turbine,OH,Midwest,1,0.1,2012,7.1e-05,0.18,0.6
+Prairie Winds Minot Wind 2,ND,Rest of U.S.,3,4.5,2009,7.1e-05,0.18,2.9
+Three D Metals Corporation,OH,Midwest,1,0.1,2009,7.1e-05,0.18,1.0
+Williams Stone,MA,Rest of U.S.,1,0.6,2009,7.1e-05,0.18,1.0
+unknown Tuscola County,MI,Midwest,1,0.0,2020,7.1e-05,0.18,0.8
+Appalachian State,NC,Rest of U.S.,1,0.1,2009,6.5e-05,0.16,0.9
+Applied Materials,MA,Rest of U.S.,1,2.5,2012,6.5e-05,0.16,0.6
+City of Medford,MA,Rest of U.S.,1,0.1,2009,6.5e-05,0.16,0.8
+Dry Lake II,AZ,Rest of U.S.,31,65.1,2010,6.5e-05,0.16,17.2
+Fenner Wind Power Project - Repower,NY,Rest of U.S.,1,1.5,2012,6.5e-05,0.16,1.1
+Jiminy Peak Ski Resort,MA,Rest of U.S.,1,1.5,2007,6.5e-05,0.16,0.9
+Nature's Classroom Wind Turbine,MA,Rest of U.S.,1,0.1,2009,6.5e-05,0.16,0.8
+Pembina Border Station,ND,Rest of U.S.,1,1.0,2012,6.5e-05,0.16,0.6
+Pine Ridge Job Corp,NE,Tornado Alley,1,0.1,2010,6.5e-05,0.16,1.1
+Springview II Wind Facility,NE,Tornado Alley,2,3.0,2011,6.5e-05,0.16,1.4
+unknown Lea County 2,NM,Rest of U.S.,1,0.0,2013,6.5e-05,0.16,0.8
+unknown Scotts Bluff County,NE,Tornado Alley,1,0.0,2010,6.5e-05,0.16,1.0
+Bingham Wind,ME,Rest of U.S.,56,184.8,2016,5.8e-05,0.15,48.7
+Cuyahoga County Fairgrounds,OH,Midwest,1,0.5,2012,5.8e-05,0.15,0.7
+Equity Industrial Partners,MA,Rest of U.S.,2,4.0,2012,5.8e-05,0.15,0.6
+F.E. Warren Air Force Base,WY,Rest of U.S.,2,1.3,2005,5.8e-05,0.15,0.6
+Holy Name Catholic High School,MA,Rest of U.S.,1,0.6,2008,5.8e-05,0.15,0.8
+LWSC Wind Turbine,MA,Rest of U.S.,1,0.6,2014,5.8e-05,0.15,0.7
+Lake Region State College Wind Turbine,ND,Rest of U.S.,1,1.6,2013,5.8e-05,0.15,0.6
+Mount Wachusett Wind Farm,MA,Rest of U.S.,2,3.0,2009,5.8e-05,0.15,0.6
+No Fossil Fuel - Kingston,MA,Rest of U.S.,3,6.0,2012,5.8e-05,0.15,0.8
+Stoney Corners II,MI,Midwest,10,20.5,2010,5.8e-05,0.15,2.0
+University of Delaware,DE,Rest of U.S.,1,2.0,2010,5.8e-05,0.15,0.6
+unknown Crockett County,TX,Tornado Alley,1,0.0,2025,5.8e-05,0.15,1.1
+Anticline Wind,WY,Rest of U.S.,38,124.3,2024,5.2e-05,0.13,17.3
+Berkshire East Ski Area,MA,Rest of U.S.,1,0.9,2010,5.2e-05,0.13,0.6
+Brazos Wind Ranch,TX,Tornado Alley,1,1.0,2003,5.2e-05,0.13,0.4
+Carthage Wind Turbine,SD,Tornado Alley,1,0.1,2002,5.2e-05,0.13,0.7
+Forbes Park,MA,Rest of U.S.,1,0.6,2008,5.2e-05,0.13,0.6
+Goshen North,ID,Rest of U.S.,83,124.5,2010,5.2e-05,0.13,102.4
+Hull Wind Phase II,MA,Rest of U.S.,1,1.8,2006,5.2e-05,0.13,0.6
+Ipswich II,MA,Rest of U.S.,1,2.0,2012,5.2e-05,0.13,0.6
+Kingston,MA,Rest of U.S.,1,2.0,2012,5.2e-05,0.13,0.7
+Mark Richey Woodworking,MA,Rest of U.S.,1,0.6,2009,5.2e-05,0.13,0.6
+North Allegheny Repower,PA,Rest of U.S.,1,2.2,2009,5.2e-05,0.13,0.8
+Otis Wind Energy Project,MA,Rest of U.S.,1,1.5,2017,5.2e-05,0.13,0.7
+Record Hill,ME,Rest of U.S.,22,50.6,2011,5.2e-05,0.13,2.1
+Scituate Wind,MA,Rest of U.S.,1,1.5,2012,5.2e-05,0.13,0.7
+Spruce Mountain,ME,Rest of U.S.,10,20.0,2011,5.2e-05,0.13,1.4
+Stoney Corners - Repower,MI,Midwest,7,14.3,2009,5.2e-05,0.13,1.8
+Turkey Hill Frey Farm,PA,Rest of U.S.,2,3.2,2011,5.2e-05,0.13,0.8
+WED Coventry 2,RI,Rest of U.S.,3,4.5,2016,5.2e-05,0.13,1.0
+unknown Greene County,NY,Rest of U.S.,1,0.0,2011,5.2e-05,0.13,0.5
+unknown Guernsey County,OH,Midwest,1,0.0,2018,5.2e-05,0.13,1.0
+unknown Matagorda County,TX,Tornado Alley,2,0.0,,5.2e-05,0.13,0.7
+unknown Tuscarawas County,OH,Midwest,1,0.0,2018,5.2e-05,0.13,0.8
+Busch Ranch II,CO,Rest of U.S.,27,59.4,2019,4.5e-05,0.11,4.6
+Great Lakes Science Center,OH,Midwest,1,0.2,2006,4.5e-05,0.11,0.6
+MWRA Deer Island,MA,Rest of U.S.,2,1.2,2009,4.5e-05,0.11,0.5
+Patriot Wind,TX,Tornado Alley,63,226.1,2019,4.5e-05,0.11,33.5
+Philips Lightolier,MA,Rest of U.S.,1,2.0,2012,4.5e-05,0.11,0.7
+Roxwind,ME,Rest of U.S.,4,15.2,2021,4.5e-05,0.11,1.9
+Seneca Nation,NY,Rest of U.S.,1,1.5,2017,4.5e-05,0.11,1.2
+Sheffield,VT,Rest of U.S.,16,40.0,2011,4.5e-05,0.11,1.7
+Steel Winds,NY,Rest of U.S.,8,20.0,2007,4.5e-05,0.11,1.2
+WED Shun II,RI,Rest of U.S.,1,3.0,2018,4.5e-05,0.11,0.9
+unknown Hughes County,SD,Tornado Alley,1,0.0,2023,4.5e-05,0.11,1.6
+unknown Union County,NM,Rest of U.S.,2,0.0,2013,4.5e-05,0.11,1.2
+Beaver Creek Wind,MT,Rest of U.S.,88,248.2,2025,3.9e-05,0.1,84.2
+Diamond Willow extension,MT,Rest of U.S.,8,12.0,2010,3.9e-05,0.1,3.7
+Field's Point Wastewater Treatment Facility,RI,Rest of U.S.,3,4.5,2012,3.9e-05,0.1,0.6
+Green Providence Wind II,RI,Rest of U.S.,2,3.0,2021,3.9e-05,0.1,0.6
+Half Hollow Nursery,NY,Rest of U.S.,1,0.1,2010,3.9e-05,0.1,0.6
+Harbec Plastics,NY,Rest of U.S.,2,1.1,2012,3.9e-05,0.1,1.8
+Heritage Garden,MI,Midwest,14,28.0,2012,3.9e-05,0.1,2.0
+IBEW local 103,MA,Rest of U.S.,1,0.1,2005,3.9e-05,0.1,0.5
+Ipswich,MA,Rest of U.S.,1,1.6,2011,3.9e-05,0.1,0.5
+Lamar III,CO,Rest of U.S.,1,1.5,2004,3.9e-05,0.1,0.6
+Meadow Creek,ID,Rest of U.S.,57,119.7,2012,3.9e-05,0.1,76.8
+Midway,TX,Tornado Alley,46,159.4,2019,3.9e-05,0.1,25.1
+Mount St. Mary's Abbey,MA,Rest of U.S.,1,0.1,2009,3.9e-05,0.1,0.6
+Penescal,TX,Tornado Alley,84,201.6,2009,3.9e-05,0.1,24.9
+Saddleback Ridge,ME,Rest of U.S.,12,34.2,2015,3.9e-05,0.1,1.6
+WED Coventry 4,RI,Rest of U.S.,1,1.5,2016,3.9e-05,0.1,0.7
+unknown Chautauqua County,NY,Rest of U.S.,1,0.0,,3.9e-05,0.1,1.1
+unknown Kings County,NY,Rest of U.S.,1,0.0,2015,3.9e-05,0.1,1.0
+unknown Lea County 3,NM,Rest of U.S.,1,0.0,2013,3.9e-05,0.1,0.5
+unknown Upton County,TX,Tornado Alley,1,0.0,2019,3.9e-05,0.1,0.7
+Air Force (Laramie),WY,Rest of U.S.,1,2.0,2009,3.2e-05,0.08,0.4
+Benson Creek,OR,Rest of U.S.,5,10.0,2017,3.2e-05,0.08,2.2
+Camelot Wind Project,MA,Rest of U.S.,1,1.5,2012,3.2e-05,0.08,0.4
+Charlestown Wind Turbine,MA,Rest of U.S.,1,1.5,2011,3.2e-05,0.08,0.4
+Conneaut Waste Water Treatment,OH,Midwest,1,0.4,2010,3.2e-05,0.08,0.9
+Elkhorn Valley (08),OR,Rest of U.S.,2,3.3,2008,3.2e-05,0.08,2.2
+Falmouth Notus,MA,Rest of U.S.,1,1.6,2010,3.2e-05,0.08,0.5
+Green Providence Wind I,RI,Rest of U.S.,1,1.5,2021,3.2e-05,0.08,0.5
+Jericho Mountain,NH,Rest of U.S.,5,14.2,2015,3.2e-05,0.08,0.9
+Judith Gap,MT,Rest of U.S.,90,135.0,2005,3.2e-05,0.08,70.1
+Lincoln Electric,OH,Midwest,1,2.5,2011,3.2e-05,0.08,0.4
+Medicine Bow,WY,Rest of U.S.,9,6.3,2015,3.2e-05,0.08,1.2
+Moscow Wind,ME,Rest of U.S.,14,58.8,2025,3.2e-05,0.08,26.7
+Papalote Creek II,TX,Tornado Alley,87,200.1,2010,3.2e-05,0.08,20.9
+Portsmouth Abbey School,RI,Rest of U.S.,1,0.7,2006,3.2e-05,0.08,0.6
+Sandywoods,RI,Rest of U.S.,1,0.3,2012,3.2e-05,0.08,0.6
+Templeton Wind Turbine,MA,Rest of U.S.,1,1.5,2010,3.2e-05,0.08,0.3
+WED Plainfield II,RI,Rest of U.S.,1,3.0,2018,3.2e-05,0.08,0.6
+WED Plainfield III,RI,Rest of U.S.,1,3.0,2018,3.2e-05,0.08,0.6
+WED Shun III,RI,Rest of U.S.,1,3.0,2018,3.2e-05,0.08,0.6
+unknown Chaves County,NM,Rest of U.S.,1,0.0,2020,3.2e-05,0.08,0.6
+unknown Oxford County,ME,Rest of U.S.,3,0.0,,3.2e-05,0.08,1.3
+unknown Pennington County 2,SD,Tornado Alley,1,0.0,,3.2e-05,0.08,0.7
+Bayonne Wind Energy Project,NJ,Rest of U.S.,1,1.5,2012,2.6e-05,0.06,0.6
+Canton Mountain,ME,Rest of U.S.,8,22.8,2017,2.6e-05,0.06,1.0
+Casper Wind Farm,WY,Rest of U.S.,11,16.5,2009,2.6e-05,0.06,2.7
+Conneaut Middle School,OH,Midwest,1,0.6,2010,2.6e-05,0.06,0.7
+Fairhaven Wind,MA,Rest of U.S.,2,3.0,2012,2.6e-05,0.06,0.4
+Falmouth Wastewater,MA,Rest of U.S.,1,1.6,2010,2.6e-05,0.06,0.4
+Hodges Badge,RI,Rest of U.S.,1,0.2,2012,2.6e-05,0.06,0.5
+Massachusetts Maritime Academy,MA,Rest of U.S.,1,0.7,2006,2.6e-05,0.06,0.4
+Phoenix Press,CT,Rest of U.S.,1,0.1,2010,2.6e-05,0.06,0.4
+Rock of Ages,VT,Rest of U.S.,1,0.1,2010,2.6e-05,0.06,0.9
+South Peak,MT,Rest of U.S.,29,79.9,2020,2.6e-05,0.06,76.6
+University of Massachusetts Dartmouth,MA,Rest of U.S.,1,0.6,2012,2.6e-05,0.06,0.4
+WED Coventry 3,RI,Rest of U.S.,1,1.5,2016,2.6e-05,0.06,0.5
+WED Coventry 5,RI,Rest of U.S.,1,1.5,2017,2.6e-05,0.06,0.5
+WED Green Hill,RI,Rest of U.S.,1,3.0,2018,2.6e-05,0.06,0.5
+WED Plainfield,RI,Rest of U.S.,1,3.0,2018,2.6e-05,0.06,0.5
+WED Shun I,RI,Rest of U.S.,1,3.0,2018,2.6e-05,0.06,0.5
+Willow Spring,OR,Rest of U.S.,5,10.0,2017,2.6e-05,0.06,1.8
+Zotos,NY,Rest of U.S.,2,3.3,2011,2.6e-05,0.06,0.6
+unknown Cayuga County,NY,Rest of U.S.,1,0.0,2016,2.6e-05,0.06,0.6
+Cedar Creek Wind,ID,Rest of U.S.,47,159.8,2024,1.9e-05,0.05,38.4
+Durbin Creek,OR,Rest of U.S.,5,10.0,2017,1.9e-05,0.05,1.3
+Future Generation Wind,MA,Rest of U.S.,4,8.0,2016,1.9e-05,0.05,0.3
+Gulf Wind,TX,Tornado Alley,44,105.6,2009,1.9e-05,0.05,10.9
+Gulf Wind Repower,TX,Tornado Alley,74,170.2,2021,1.9e-05,0.05,12.4
+Jett Creek,OR,Rest of U.S.,5,10.0,2017,1.9e-05,0.05,1.3
+Kenston School District,OH,Midwest,1,0.8,2012,1.9e-05,0.05,0.3
+Lime Wind,OR,Rest of U.S.,6,3.0,2011,1.9e-05,0.05,1.3
+Maple Ridge I,NY,Rest of U.S.,1,1.6,2006,1.9e-05,0.05,1.0
+Mountain View Grand,NH,Rest of U.S.,1,0.1,2009,1.9e-05,0.05,0.6
+Rosebud Sioux,SD,Tornado Alley,1,0.8,2003,1.9e-05,0.05,0.9
+Skookumchuck,WA,Rest of U.S.,38,136.8,2020,1.9e-05,0.05,60.4
+Spion Kop,MT,Rest of U.S.,25,40.0,2012,1.9e-05,0.05,57.5
+WED Coventry 1,RI,Rest of U.S.,1,1.5,2016,1.9e-05,0.05,0.4
+Wolverine Creek,ID,Rest of U.S.,43,64.5,2005,1.9e-05,0.05,38.4
+Woods Hole Research Center,MA,Rest of U.S.,1,0.1,2009,1.9e-05,0.05,0.3
+unknown Delta County,MI,Midwest,1,0.0,2020,1.9e-05,0.05,1.0
+unknown Sioux County,ND,Rest of U.S.,1,0.0,2017,1.9e-05,0.05,0.4
+AFCEE MMR Turbines,MA,Rest of U.S.,2,3.0,2011,1.3e-05,0.03,0.2
+Big Timber,MT,Rest of U.S.,14,25.1,2018,1.3e-05,0.03,28.1
+Cabazon,CA,Rest of U.S.,109,76.4,2002,1.3e-05,0.03,84.4
+Camp Williams,UT,Rest of U.S.,2,0.9,2005,1.3e-05,0.03,9.4
+Dillon,CA,Rest of U.S.,45,45.0,2008,1.3e-05,0.03,84.4
+Garnet Wind Project,CA,Rest of U.S.,13,6.5,2009,1.3e-05,0.03,84.4
+Harbor Wind,TX,Tornado Alley,6,9.0,2012,1.3e-05,0.03,8.4
+Kibby Mountain II,ME,Rest of U.S.,22,66.0,2010,1.3e-05,0.03,8.9
+"Kibby Mountain, phase I",ME,Rest of U.S.,22,66.0,2009,1.3e-05,0.03,8.9
+Massachusetts National Cemetery,MA,Rest of U.S.,1,0.1,2010,1.3e-05,0.03,0.2
+Mesalands,NM,Rest of U.S.,1,1.5,2008,1.3e-05,0.03,0.3
+Prospector,OR,Rest of U.S.,5,10.0,2017,1.3e-05,0.03,0.9
+Pueblo Towers,CO,Rest of U.S.,1,1.8,2010,1.3e-05,0.03,1.9
+San Gorgonio Farms Wind Farm,CA,Rest of U.S.,114,31.4,2016,1.3e-05,0.03,84.4
+Stella,TX,Tornado Alley,67,201.0,2018,1.3e-05,0.03,6.7
+Stillwater Big Sky,MT,Rest of U.S.,31,79.8,2018,1.3e-05,0.03,28.1
+Town of Richland,NY,Rest of U.S.,1,0.1,2010,1.3e-05,0.03,0.4
+Two Dot Wind Farm,MT,Rest of U.S.,7,0.5,2005,1.3e-05,0.03,28.0
+WED Portsmouth 1,RI,Rest of U.S.,1,1.5,2016,1.3e-05,0.03,0.2
+Weaver,ME,Rest of U.S.,22,72.6,2020,1.3e-05,0.03,7.7
+Whitewater Hill,CA,Rest of U.S.,41,61.5,2002,1.3e-05,0.03,84.4
+6th Space Warning Squadron,MA,Rest of U.S.,2,3.4,2013,6e-06,0.02,0.1
+Air Force (Barnstable),MA,Rest of U.S.,1,1.5,2009,6e-06,0.02,0.1
+Alta Mesa,CA,Rest of U.S.,7,28.0,2025,6e-06,0.02,42.2
+BLM-JCI,WY,Rest of U.S.,1,0.1,2010,6e-06,0.02,1.3
+Busch Ranch,CO,Rest of U.S.,16,28.8,2012,6e-06,0.02,0.7
+Clearwater Wind II,MT,Rest of U.S.,36,100.0,2023,6e-06,0.02,4.1
+East Winds,CA,Rest of U.S.,7,4.2,1985,6e-06,0.02,42.2
+El Sauz Ranch,TX,Tornado Alley,67,301.5,2025,6e-06,0.02,3.0
+High Winds,CA,Rest of U.S.,90,162.0,2003,6e-06,0.02,1658.6
+Javelina,TX,Tornado Alley,126,249.7,2015,6e-06,0.02,361.6
+Karen Avenue Windfarm,CA,Rest of U.S.,12,11.7,2004,6e-06,0.02,42.2
+Las Majadas,TX,Tornado Alley,125,273.6,2021,6e-06,0.02,70.5
+Latigo,UT,Rest of U.S.,27,62.1,2016,6e-06,0.02,153.1
+Mesa Wind Repowering,CA,Rest of U.S.,7,28.0,2024,6e-06,0.02,42.2
+Mountain View IV,CA,Rest of U.S.,49,49.0,2012,6e-06,0.02,42.2
+Palm Springs (repower),CA,Rest of U.S.,33,49.5,2011,6e-06,0.02,42.2
+Peak View Wind,CO,Rest of U.S.,34,60.9,2016,6e-06,0.02,0.9
+Pryor Mountain,MT,Rest of U.S.,114,239.8,2021,6e-06,0.02,16.9
+Spanish Fork,UT,Rest of U.S.,9,18.9,2008,6e-06,0.02,4.7
+Stoney Corners,MI,Midwest,2,5.0,2008,6e-06,0.02,0.2
+Swauk Valley,WA,Rest of U.S.,5,4.2,2012,6e-06,0.02,
+Two Dot,MT,Rest of U.S.,6,9.7,2014,6e-06,0.02,14.0
+unknown Addison County,VT,Rest of U.S.,1,0.1,2013,6e-06,0.02,0.2
+unknown Niagara County,NY,Rest of U.S.,1,0.0,2017,6e-06,0.02,0.2
+251 Wind,CA,Rest of U.S.,3,0.3,1987,0.0,0.0,
+Alite Wind Farm,CA,Rest of U.S.,8,24.0,2008,0.0,0.0,
+Alta I,CA,Rest of U.S.,101,151.5,2010,0.0,0.0,
+Alta II,CA,Rest of U.S.,41,123.0,2010,0.0,0.0,
+Alta III,CA,Rest of U.S.,50,150.0,2011,0.0,0.0,
+Alta IV,CA,Rest of U.S.,37,111.0,2011,0.0,0.0,
+Alta V,CA,Rest of U.S.,56,168.0,2011,0.0,0.0,
+Alta VI (partial),CA,Rest of U.S.,46,138.0,2011,0.0,0.0,
+Alta VIII (partial),CA,Rest of U.S.,58,174.0,2011,0.0,0.0,
+Alta X,CA,Rest of U.S.,48,136.8,2013,0.0,0.0,
+Alta XI,CA,Rest of U.S.,49,91.3,2013,0.0,0.0,
+Altech III,CA,Rest of U.S.,5,0.5,1985,0.0,0.0,
+Anheuser-Busch Fairfield,CA,Rest of U.S.,2,3.4,2014,0.0,0.0,
+Aragone Mesa,NM,Rest of U.S.,3,0.0,2022,0.0,0.0,
+Aragonne Mesa 2,NM,Rest of U.S.,50,134.6,2022,0.0,0.0,
+Aragonne Mesa 2 Expansion,NM,Rest of U.S.,33,91.5,2022,0.0,0.0,
+Barnstable Wastewater Treatment Facility,MA,Rest of U.S.,2,0.2,2010,0.0,0.0,
+Barstow Marine Logistics Base,CA,Rest of U.S.,1,1.5,2009,0.0,0.0,
+Big Horn,WA,Rest of U.S.,133,199.5,2006,0.0,0.0,
+Big Horn 2,WA,Rest of U.S.,25,50.0,2010,0.0,0.0,
+Biglow Canyon I,OR,Rest of U.S.,76,125.4,2007,0.0,0.0,
+Biglow Canyon II,OR,Rest of U.S.,65,149.5,2009,0.0,0.0,
+Biglow Canyon III,OR,Rest of U.S.,76,174.8,2010,0.0,0.0,
+Bolton Valley Resort,VT,Rest of U.S.,1,0.1,2009,0.0,0.0,
+Borderlands,NM,Rest of U.S.,34,99.8,2021,0.0,0.0,
+Brookfield Tehachapi 1 (CCDLP),CA,Rest of U.S.,26,78.0,2012,0.0,0.0,
+Brookfield Tehachapi 2,CA,Rest of U.S.,8,24.0,2012,0.0,0.0,
+Bruenning's Breeze,TX,Tornado Alley,76,228.0,2017,0.0,0.0,
+Buena Vista,CA,Rest of U.S.,38,38.0,2006,0.0,0.0,
+Bull Hill,ME,Rest of U.S.,19,34.2,2012,0.0,0.0,
+Burley Butte,ID,Rest of U.S.,13,19.5,2011,0.0,0.0,
+Cabazon-Shell,CA,Rest of U.S.,3,2.0,2002,0.0,0.0,
+California State Prison Los Angeles County,CA,Rest of U.S.,1,1.9,2017,0.0,0.0,
+Cameron,TX,Tornado Alley,55,165.0,2015,0.0,0.0,
+Cameron Ridge,CA,Rest of U.S.,17,11.9,1999,0.0,0.0,
+Camp Reed,ID,Rest of U.S.,15,22.5,2010,0.0,0.0,
+Cape Cod Regional Transit Authority,MA,Rest of U.S.,1,0.1,2010,0.0,0.0,
+Cassia,ID,Rest of U.S.,14,29.4,2009,0.0,0.0,
+Cedro Hill,TX,Tornado Alley,100,150.0,2010,0.0,0.0,
+Cemex Black Mountain Quarry,CA,Rest of U.S.,2,3.0,2012,0.0,0.0,
+Cemex Madison,CA,Rest of U.S.,1,1.5,2012,0.0,0.0,
+Cemex River Plant,CA,Rest of U.S.,2,3.2,2012,0.0,0.0,
+Chopin,OR,Rest of U.S.,6,9.9,2016,0.0,0.0,
+Chopin (Phase II),OR,Rest of U.S.,5,8.7,2022,0.0,0.0,
+City of Soledad Water Reclamation Facility,CA,Rest of U.S.,1,1.9,2014,0.0,0.0,
+Clearwater,MT,Rest of U.S.,1,0.0,2022,0.0,0.0,
+Clearwater Energy Project 1A,MT,Rest of U.S.,131,365.5,2022,0.0,0.0,
+Clearwater Wind III,MT,Rest of U.S.,36,99.3,2024,0.0,0.0,
+Coachella Hills,CA,Rest of U.S.,16,57.1,2021,0.0,0.0,
+Coastal Energy,WA,Rest of U.S.,4,6.0,2010,0.0,0.0,
+Cold Springs,ID,Rest of U.S.,60,138.0,2012,0.0,0.0,
+Combine Hills I,OR,Rest of U.S.,41,41.0,2003,0.0,0.0,
+Combine Hills II,OR,Rest of U.S.,63,63.0,2009,0.0,0.0,
+"Condon Wind Project, phase I",OR,Rest of U.S.,41,24.6,2001,0.0,0.0,
+"Condon Wind Project, phase II",OR,Rest of U.S.,42,25.2,2002,0.0,0.0,
+Coram (Tehachapi 3),CA,Rest of U.S.,1,1.5,2004,0.0,0.0,
+Coram Energy LLC,CA,Rest of U.S.,8,12.0,2005,0.0,0.0,
+Correctional Training Facility,CA,Rest of U.S.,1,1.7,2018,0.0,0.0,
+Diablo Winds,CA,Rest of U.S.,31,20.5,2004,0.0,0.0,
+Difwind 6,CA,Rest of U.S.,190,20.5,1987,0.0,0.0,
+Doerfler Farms,OR,Rest of U.S.,1,0.2,2011,0.0,0.0,
+Dole Fresh Vegetables,CA,Rest of U.S.,2,5.6,2022,0.0,0.0,
+Downeast Wind,ME,Rest of U.S.,30,126.0,2025,0.0,0.0,
+Dynapower,VT,Rest of U.S.,1,0.1,2010,0.0,0.0,
+Dynapower 1,VT,Rest of U.S.,1,0.1,1997,0.0,0.0,
+East Broadview Wind Project,MT,Rest of U.S.,1,1.7,2018,0.0,0.0,
+East Raymond,TX,Tornado Alley,91,200.0,2020,0.0,0.0,
+Echo 1-7,OR,Rest of U.S.,27,44.5,2009,0.0,0.0,
+Echo 8-9,OR,Rest of U.S.,10,20.0,2009,0.0,0.0,
+Edom Hills (repower),CA,Rest of U.S.,8,20.0,2008,0.0,0.0,
+El Cabo,NM,Rest of U.S.,142,298.2,2017,0.0,0.0,
+Evanston (Wyoming Wind Energy Center),WY,Rest of U.S.,78,140.4,2003,0.0,0.0,
+Fairfield Wind Farm,MT,Rest of U.S.,6,10.0,2014,0.0,0.0,
+Fossil Gulch,ID,Rest of U.S.,7,10.5,2005,0.0,0.0,
+Fox Islands,ME,Rest of U.S.,3,4.5,2009,0.0,0.0,
+GSA,ME,Rest of U.S.,2,0.2,2010,0.0,0.0,
+Georgia Mountain,VT,Rest of U.S.,4,10.0,2012,0.0,0.0,
+Glacier I,MT,Rest of U.S.,71,106.5,2008,0.0,0.0,
+Glacier Wind II,MT,Rest of U.S.,69,103.5,2009,0.0,0.0,
+Gold Hills Wind,OR,Rest of U.S.,1,0.0,2021,0.0,0.0,
+Golden Acorn Casino,CA,Rest of U.S.,1,1.9,2014,0.0,0.0,
+Golden Hills,CA,Rest of U.S.,48,81.6,2015,0.0,0.0,
+Golden Hills (Oregon),OR,Rest of U.S.,50,197.0,2022,0.0,0.0,
+Golden Hills North,CA,Rest of U.S.,20,46.0,2017,0.0,0.0,
+Golden Valley,ID,Rest of U.S.,8,12.0,2011,0.0,0.0,
+Goodnoe Hills,WA,Rest of U.S.,47,103.4,2008,0.0,0.0,
+Gordon Butte,MT,Rest of U.S.,6,9.0,2012,0.0,0.0,
+Greenfield Wind Farm,MT,Rest of U.S.,13,29.9,2016,0.0,0.0,
+H & S - Tehachapi,CA,Rest of U.S.,21,1.9,1985,0.0,0.0,
+Hancock,ME,Rest of U.S.,17,51.0,2016,0.0,0.0,
+Hatchett Ridge,CA,Rest of U.S.,44,101.2,2010,0.0,0.0,
+Hay Canyon,OR,Rest of U.S.,48,100.8,2009,0.0,0.0,
+Heritage Flight,VT,Rest of U.S.,1,0.1,2009,0.0,0.0,
+Hidalgo,TX,Tornado Alley,75,150.0,2016,0.0,0.0,
+Hidalgo II,TX,Tornado Alley,64,150.4,2020,0.0,0.0,
+High Mesa,ID,Rest of U.S.,19,39.9,2012,0.0,0.0,
+Historic Victory Garden (Wind Stream),CA,Rest of U.S.,213,16.0,1982,0.0,0.0,
+Hopkins Ridge II,WA,Rest of U.S.,4,7.2,2008,0.0,0.0,
+Hopkins Ridge Wind Project,WA,Rest of U.S.,83,149.4,2005,0.0,0.0,
+Horse Butte,ID,Rest of U.S.,32,57.6,2012,0.0,0.0,
+Horseshoe Bend,OR,Rest of U.S.,116,319.0,2012,0.0,0.0,
+Horseshoe Bend/ranch pit,MT,Rest of U.S.,6,9.0,2006,0.0,0.0,
+Huerfano River,CO,Rest of U.S.,4,8.0,2013,0.0,0.0,
+Hyannis Country Garden,MA,Rest of U.S.,1,0.1,2008,0.0,0.0,
+Inland Empire Utility Agency,CA,Rest of U.S.,1,1.0,2011,0.0,0.0,
+Javelina II,TX,Tornado Alley,100,200.0,2016,0.0,0.0,
+Jericho Rise,NY,Rest of U.S.,37,77.7,2016,0.0,0.0,
+Juniper Canyon,WA,Rest of U.S.,63,151.2,2011,0.0,0.0,
+Kingdom Community Wind,VT,Rest of U.S.,21,63.0,2012,0.0,0.0,
+Kingman,AZ,Rest of U.S.,5,10.0,2011,0.0,0.0,
+Klondike I,OR,Rest of U.S.,16,24.0,2001,0.0,0.0,
+Klondike II,OR,Rest of U.S.,50,80.0,2005,0.0,0.0,
+Klondike III,OR,Rest of U.S.,124,221.2,2007,0.0,0.0,
+Klondike IIIA,OR,Rest of U.S.,52,78.0,2008,0.0,0.0,
+Kumeyaay Phase I,CA,Rest of U.S.,25,50.0,2005,0.0,0.0,
+La Chalupa,TX,Tornado Alley,55,173.2,2021,0.0,0.0,
+La Joya,NM,Rest of U.S.,76,212.8,2021,0.0,0.0,
+La Joya II,NM,Rest of U.S.,35,91.9,2021,0.0,0.0,
+Lake Palmdale,CA,Rest of U.S.,1,0.9,2004,0.0,0.0,
+Las Lomas,TX,Tornado Alley,48,201.6,2020,0.0,0.0,
+Leaning Juniper,OR,Rest of U.S.,67,109.2,2006,0.0,0.0,
+Leaning Juniper II,OR,Rest of U.S.,117,201.3,2011,0.0,0.0,
+Linden,WA,Rest of U.S.,25,50.0,2010,0.0,0.0,
+Los Vientos I,TX,Tornado Alley,87,200.1,2012,0.0,0.0,
+Los Vientos II,TX,Tornado Alley,84,201.6,2012,0.0,0.0,
+Los Vientos III,TX,Tornado Alley,100,200.0,2015,0.0,0.0,
+Los Vientos IV,TX,Tornado Alley,100,200.0,2016,0.0,0.0,
+Los Vientos V,TX,Tornado Alley,55,110.0,2015,0.0,0.0,
+Lower Snake River Phase I,WA,Rest of U.S.,149,342.7,2012,0.0,0.0,
+Macho Springs Wind Farm I,NM,Rest of U.S.,28,50.4,2011,0.0,0.0,
+Magic Valley,TX,Tornado Alley,112,203.3,2012,0.0,0.0,
+Mann Packing,CA,Rest of U.S.,1,1.7,2019,0.0,0.0,
+Manzana Winds,CA,Rest of U.S.,126,189.0,2012,0.0,0.0,
+Marble River,NY,Rest of U.S.,70,215.2,2012,0.0,0.0,
+Marengo I,WA,Rest of U.S.,78,156.0,2007,0.0,0.0,
+Marengo II,WA,Rest of U.S.,39,78.0,2008,0.0,0.0,
+Mars Hill,ME,Rest of U.S.,28,42.0,2007,0.0,0.0,
+Martinsdale Wind Farm,MT,Rest of U.S.,11,0.7,2005,0.0,0.0,
+McEvoy Ranch,CA,Rest of U.S.,1,0.2,2009,0.0,0.0,
+Mesteno,TX,Tornado Alley,56,201.6,2019,0.0,0.0,
+Milford Phase I,UT,Rest of U.S.,97,203.5,2009,0.0,0.0,
+Milford Phase II,UT,Rest of U.S.,68,102.0,2011,0.0,0.0,
+Milner Dam,ID,Rest of U.S.,13,19.5,2011,0.0,0.0,
+"Mojave 16, 17 & 18 (Desertwind III PPC Trust)",CA,Rest of U.S.,276,78.8,1989,0.0,0.0,
+Montague,OR,Rest of U.S.,56,200.8,2019,0.0,0.0,
+Monte Cristo 1 Wind,TX,Tornado Alley,53,238.5,2025,0.0,0.0,
+Montezuma,CA,Rest of U.S.,16,36.8,2010,0.0,0.0,
+Montezuma Winds II,CA,Rest of U.S.,34,78.2,2012,0.0,0.0,
+Mountain Home,ID,Rest of U.S.,20,42.0,2009,0.0,0.0,
+Mountain View Power Partners I & II,CA,Rest of U.S.,16,9.6,2001,0.0,0.0,
+Mountain View Power Partners III,CA,Rest of U.S.,34,22.4,2003,0.0,0.0,
+Mountain View Power Partners Repower,CA,Rest of U.S.,16,66.7,2022,0.0,0.0,
+Mountain Wind I,WY,Rest of U.S.,29,60.9,2008,0.0,0.0,
+Mountain Wind II,WY,Rest of U.S.,38,79.8,2008,0.0,0.0,
+Musselshell I,MT,Rest of U.S.,7,10.5,2012,0.0,0.0,
+Musselshell II,MT,Rest of U.S.,7,10.5,2012,0.0,0.0,
+Mustang Hills,CA,Rest of U.S.,6,18.0,2012,0.0,0.0,
+Nantucket High School,MA,Rest of U.S.,1,0.1,2010,0.0,0.0,
+Nestle Waters,CA,Rest of U.S.,2,3.0,2012,0.0,0.0,
+Nestle Waters II,CA,Rest of U.S.,1,1.9,2018,0.0,0.0,
+Nine Canyon,WA,Rest of U.S.,37,48.1,2002,0.0,0.0,
+Nine Canyon II,WA,Rest of U.S.,12,15.6,2003,0.0,0.0,
+Nine Canyon III,WA,Rest of U.S.,14,32.2,2008,0.0,0.0,
+Noble Altona,NY,Rest of U.S.,65,97.5,2009,0.0,0.0,
+Noble Chateaugay,NY,Rest of U.S.,71,106.5,2009,0.0,0.0,
+Noble Clinton,NY,Rest of U.S.,67,100.5,2008,0.0,0.0,
+Noble Ellenburg,NY,Rest of U.S.,54,81.0,2008,0.0,0.0,
+North Hurlburt,OR,Rest of U.S.,24,68.2,2012,0.0,0.0,
+North Kingstown Green,RI,Rest of U.S.,1,1.5,2012,0.0,0.0,
+North Sky River,CA,Rest of U.S.,100,162.0,2012,0.0,0.0,
+Oak Creek Energy Systems,CA,Rest of U.S.,11,4.9,1999,0.0,0.0,
+Oak Creek Wind Power Phase 2,CA,Rest of U.S.,33,23.1,1999,0.0,0.0,
+Oakfield Wind,ME,Rest of U.S.,48,147.6,2015,0.0,0.0,
+Oasis Repowering,CA,Rest of U.S.,16,55.2,2020,0.0,0.0,
+Ocotillo Wind I,CA,Rest of U.S.,112,264.2,2013,0.0,0.0,
+Orchard Wind,OR,Rest of U.S.,16,40.0,2020,0.0,0.0,
+Oregon Trail,ID,Rest of U.S.,9,13.5,2011,0.0,0.0,
+PaTu Wind Farm,OR,Rest of U.S.,6,9.0,2010,0.0,0.0,
+Pacific Wind,CA,Rest of U.S.,70,143.5,2012,0.0,0.0,
+Painted Hills Repower,CA,Rest of U.S.,9,27.0,2020,0.0,0.0,
+Palmas Altas,TX,Tornado Alley,46,144.9,2019,0.0,0.0,
+Palouse,WA,Rest of U.S.,58,104.4,2012,0.0,0.0,
+Passadumkeag,ME,Rest of U.S.,13,42.9,2016,0.0,0.0,
+Patriot,ME,Rest of U.S.,3,4.5,2008,0.0,0.0,
+Patterson Pass,CA,Rest of U.S.,1,0.1,1985,0.0,0.0,
+Patterson Wind,CA,Rest of U.S.,5,0.3,1985,0.0,0.0,
+Payne's Ferry,ID,Rest of U.S.,14,21.0,2010,0.0,0.0,
+Pebble Springs,OR,Rest of U.S.,47,98.7,2009,0.0,0.0,
+Pilgrim Stage Station,ID,Rest of U.S.,7,10.5,2011,0.0,0.0,
+Pine Tree Wind Farm,CA,Rest of U.S.,80,120.0,2009,0.0,0.0,
+Pine Tree extension,CA,Rest of U.S.,10,15.0,2010,0.0,0.0,
+Pinyon Pines I,CA,Rest of U.S.,59,177.0,2012,0.0,0.0,
+Pinyon Pines II,CA,Rest of U.S.,37,111.0,2012,0.0,0.0,
+Pisgah Mountain,ME,Rest of U.S.,5,9.0,2016,0.0,0.0,
+Point Wind Plant,CA,Rest of U.S.,16,57.6,2021,0.0,0.0,
+Power County,ID,Rest of U.S.,18,45.0,2011,0.0,0.0,
+Presque Isle,ME,Rest of U.S.,1,0.6,2009,0.0,0.0,
+Rattlesnake Flat,WA,Rest of U.S.,57,149.9,2020,0.0,0.0,
+Rattlesnake Road,OR,Rest of U.S.,49,102.9,2008,0.0,0.0,
+Red Horse 2,AZ,Rest of U.S.,15,30.0,2015,0.0,0.0,
+Red Mesa,NM,Rest of U.S.,64,102.4,2010,0.0,0.0,
+Reloj del Sol,TX,Tornado Alley,63,209.4,2021,0.0,0.0,
+Ridgetop,CA,Rest of U.S.,108,13.3,1985,0.0,0.0,
+Rim Rock,MT,Rest of U.S.,126,189.0,2012,0.0,0.0,
+Rio Bravo,TX,Tornado Alley,66,237.6,2019,0.0,0.0,
+Rising Tree North,CA,Rest of U.S.,30,99.0,2014,0.0,0.0,
+Rising Tree South,CA,Rest of U.S.,30,99.0,2015,0.0,0.0,
+Robertsons Ready Mix,CA,Rest of U.S.,2,3.2,2012,0.0,0.0,
+Rockland,ID,Rest of U.S.,44,79.2,2011,0.0,0.0,
+Rollins,ME,Rest of U.S.,40,60.0,2011,0.0,0.0,
+Safeway Tracy,CA,Rest of U.S.,2,2.0,2011,0.0,0.0,
+Sagebrush (Kittitas Valley),WA,Rest of U.S.,48,100.8,2010,0.0,0.0,
+Salinas Valley State Prison,CA,Rest of U.S.,1,1.7,2018,0.0,0.0,
+Salmon Falls,ID,Rest of U.S.,14,21.0,2011,0.0,0.0,
+San Clemente Island,CA,Rest of U.S.,3,0.7,1999,0.0,0.0,
+San Gorgonio Westwinds II LLC,CA,Rest of U.S.,62,43.4,1999,0.0,0.0,
+San Gorgonio Wind Associates 7,CA,Rest of U.S.,2,2.0,1986,0.0,0.0,
+San Roman,TX,Tornado Alley,31,93.0,2016,0.0,0.0,
+Santa Fe Public Works,NM,Rest of U.S.,1,0.0,,0.0,0.0,
+Sawtooth,ID,Rest of U.S.,14,22.4,2011,0.0,0.0,
+Scheid Vineyards,CA,Rest of U.S.,1,1.9,2017,0.0,0.0,
+Sendero,TX,Tornado Alley,39,78.0,2015,0.0,0.0,
+Shakopee Mdewakanton Sioux,UT,Rest of U.S.,1,1.5,2009,0.0,0.0,
+Shepherds Flat,OR,Rest of U.S.,82,249.8,2012,0.0,0.0,
+Shiloh II,CA,Rest of U.S.,75,150.0,2009,0.0,0.0,
+Shiloh III,CA,Rest of U.S.,50,102.5,2011,0.0,0.0,
+Shiloh IV,CA,Rest of U.S.,50,102.5,2012,0.0,0.0,
+Shiloh Wind Project,CA,Rest of U.S.,106,159.0,2006,0.0,0.0,
+Silver Maple,ME,Rest of U.S.,5,20.0,2022,0.0,0.0,
+Sky River,CA,Rest of U.S.,1,0.2,1991,0.0,0.0,
+Sky River Repower,CA,Rest of U.S.,21,58.7,2021,0.0,0.0,
+Solano IV Repower,CA,Rest of U.S.,19,85.5,2024,0.0,0.0,
+Solano Phase 3,CA,Rest of U.S.,55,127.8,2012,0.0,0.0,
+Solano Phase IIA,CA,Rest of U.S.,8,24.0,2006,0.0,0.0,
+Solano Wind Project,CA,Rest of U.S.,21,63.0,2007,0.0,0.0,
+South Hurlburt,OR,Rest of U.S.,116,333.2,2012,0.0,0.0,
+Spring Valley,NV,Rest of U.S.,66,151.8,2012,0.0,0.0,
+Star Point,OR,Rest of U.S.,47,98.7,2010,0.0,0.0,
+Stateline Wind Project,WA,Rest of U.S.,454,299.6,2002,0.0,0.0,
+Stetson,ME,Rest of U.S.,38,57.0,2009,0.0,0.0,
+Stetson Wind expansion,ME,Rest of U.S.,17,25.5,2010,0.0,0.0,
+Strauss Wind,CA,Rest of U.S.,27,95.2,2023,0.0,0.0,
+Summit Wind Repowering,CA,Rest of U.S.,23,62.1,2021,0.0,0.0,
+Superior Farms,CA,Rest of U.S.,1,1.0,2012,0.0,0.0,
+Taconite Ridge Energy Center,MN,Midwest,10,25.0,2008,0.0,0.0,
+Taylor Farms,CA,Rest of U.S.,1,1.9,2014,0.0,0.0,
+Tehachapi Windplant I,CA,Rest of U.S.,134,8.7,1984,0.0,0.0,
+Tehachapi Windplant II,CA,Rest of U.S.,202,26.7,1997,0.0,0.0,
+Teichert Aggregates,CA,Rest of U.S.,1,1.5,2010,0.0,0.0,
+Thousand Springs,ID,Rest of U.S.,8,12.0,2011,0.0,0.0,
+Threemile Canyon,OR,Rest of U.S.,6,9.9,2009,0.0,0.0,
+Tooele Army Depot II,UT,Rest of U.S.,1,1.8,2016,0.0,0.0,
+Torrecillas,TX,Tornado Alley,120,300.0,2018,0.0,0.0,
+Tuana Gulch,ID,Rest of U.S.,7,10.5,2011,0.0,0.0,
+Tuana Springs,ID,Rest of U.S.,8,16.8,2010,0.0,0.0,
+Tucannon River,WA,Rest of U.S.,116,266.8,2014,0.0,0.0,
+Tule,CA,Rest of U.S.,57,131.1,2018,0.0,0.0,
+Vansycle I,OR,Rest of U.S.,38,25.1,1998,0.0,0.0,
+Vansycle II,OR,Rest of U.S.,43,102.2,2009,0.0,0.0,
+Vantage Point,WA,Rest of U.S.,60,90.0,2010,0.0,0.0,
+Vasco (repower),CA,Rest of U.S.,34,78.2,2011,0.0,0.0,
+Victorville Wind Project,CA,Rest of U.S.,1,0.8,2005,0.0,0.0,
+Voyager II,CA,Rest of U.S.,54,193.5,2018,0.0,0.0,
+Voyager Wind,CA,Rest of U.S.,38,131.1,2019,0.0,0.0,
+Wagner,CA,Rest of U.S.,2,6.0,2012,0.0,0.0,
+Walmart Red Bluff,CA,Rest of U.S.,1,1.5,2012,0.0,0.0,
+West Raymond,TX,Tornado Alley,109,236.6,2022,0.0,0.0,
+Western Spirit,NM,Rest of U.S.,377,1055.6,2021,0.0,0.0,
+Wheatfield,OR,Rest of U.S.,46,96.6,2009,0.0,0.0,
+Wheatridge East,OR,Rest of U.S.,71,200.2,2025,0.0,0.0,
+Wheatridge Wind,OR,Rest of U.S.,120,299.5,2020,0.0,0.0,
+White Creek,WA,Rest of U.S.,89,204.7,2007,0.0,0.0,
+White Hills,AZ,Rest of U.S.,126,349.6,2020,0.0,0.0,
+White Tail,TX,Tornado Alley,57,91.2,2012,0.0,0.0,
+Wild Horse I,WA,Rest of U.S.,127,228.6,2006,0.0,0.0,
+Wild Horse II,WA,Rest of U.S.,22,44.0,2009,0.0,0.0,
+Willow Creek,OR,Rest of U.S.,48,72.0,2009,0.0,0.0,
+Wind Wall,CA,Rest of U.S.,13,44.9,2021,0.0,0.0,
+Windstar,CA,Rest of U.S.,60,120.0,2012,0.0,0.0,
+Windy Point I (Tuolomne Wind Project),WA,Rest of U.S.,62,136.6,2009,0.0,0.0,
+Windy Point II,WA,Rest of U.S.,86,197.8,2009,0.0,0.0,
+Windy Point II (Windy Flats),WA,Rest of U.S.,3,6.9,2009,0.0,0.0,
+Windy Point IIa (Windy Flats Extension),WA,Rest of U.S.,25,57.5,2009,0.0,0.0,
+Yahoo Creek,ID,Rest of U.S.,14,21.0,2010,0.0,0.0,
+unknown Alameda County,CA,Rest of U.S.,19,0.0,2026,0.0,0.0,
+unknown Cameron County,TX,Tornado Alley,9,0.0,2020,0.0,0.0,
+unknown Clark County,NV,Rest of U.S.,1,0.0,2014,0.0,0.0,
+unknown El Paso County,TX,Tornado Alley,2,0.0,2015,0.0,0.0,
+unknown Erie County,NY,Rest of U.S.,2,0.1,2017,0.0,0.0,
+unknown Genesee County,NY,Rest of U.S.,1,0.0,2019,0.0,0.0,
+unknown Gilliam County,OR,Rest of U.S.,1,0.0,2008,0.0,0.0,
+unknown Hidalgo County,NM,Rest of U.S.,1,0.0,2012,0.0,0.0,
+unknown Kern County,CA,Rest of U.S.,15,17.1,2021,0.0,0.0,
+unknown Lander County,NV,Rest of U.S.,1,0.0,2012,0.0,0.0,
+unknown Meagher County,MT,Rest of U.S.,3,0.0,2018,0.0,0.0,
+unknown Merced County,CA,Rest of U.S.,25,0.0,2025,0.0,0.0,
+unknown Morrow County,OR,Rest of U.S.,1,0.0,2025,0.0,0.0,
+unknown Nantucket County,MA,Rest of U.S.,1,0.0,2010,0.0,0.0,
+unknown Riverside County,CA,Rest of U.S.,9,11.2,2023,0.0,0.0,
+unknown Rosebud County,MT,Rest of U.S.,1,0.0,,0.0,0.0,
+unknown San Miguel County,NM,Rest of U.S.,25,0.0,2025,0.0,0.0,
+unknown San Miguel County 1,NM,Rest of U.S.,1,0.0,2014,0.0,0.0,
+unknown Snohomish County,WA,Rest of U.S.,1,0.0,2012,0.0,0.0,
+unknown Solano County,CA,Rest of U.S.,2,0.0,2019,0.0,0.0,
+unknown Tehachapi Wind Resource Area 1,CA,Rest of U.S.,664,0.0,1982,0.0,0.0,
+unknown Tehachapi Wind Resource Area 3,CA,Rest of U.S.,59,35.4,2005,0.0,0.0,
+unknown Torrance County,NM,Rest of U.S.,351,0.0,2025,0.0,0.0,
+unknown Tulare County,CA,Rest of U.S.,1,0.0,2012,0.0,0.0,
+unknown Utah County,UT,Rest of U.S.,3,0.0,2015,0.0,0.0,
+unknown Ventura County,CA,Rest of U.S.,7,0.0,,0.0,0.0,
+unknown Walla Walla County,WA,Rest of U.S.,2,0.0,2015,0.0,0.0,
