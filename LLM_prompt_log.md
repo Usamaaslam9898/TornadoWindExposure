@@ -75,3 +75,4 @@ These came up while the LLM tested the toolbox. I did not send a prompt for any 
 | 8 December 2026 | can you write an email  to dr brain, that my poster is ready to reveiw, pelase ket me knw, so that i can order a print | Nothing. The LLM drafted an email asking the instructor to review the poster before it is printed. |
 | 8 December 2026 | No, I'll send it | Nothing. I send the email myself. |
 | 8 December 2026 | Before sending him, can you add PhD student with my name and also add my dep | Nothing in the toolbox. The poster now has a line under my name: "PhD Student, Department of Civil, Construction and Environmental Engineering". The poster's build script (`poster_build\build_poster.py`, kept with the poster, not in this repository) writes it. The poster has 181 words, as many as the instructor's example. |
+| 8 December 2026 | Keep PhD Student | Nothing. The LLM had asked whether the line should say "PhD Candidate" instead; the poster keeps "PhD Student". |
