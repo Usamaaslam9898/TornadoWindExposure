@@ -102,12 +102,12 @@ The downloads in `data/` and the geodatabase are not stored in this repository, 
 
 - 73,378 tornado records and 77,374 turbines (159 GW) in 1,742 wind farms.
 - 62 tornadoes crossed operating turbines from 2010 to 2025; 33 of them were rated EF2 or stronger.
-- 39% of U.S. wind capacity is in farms with a chance of 10% or more of an EF2+ strike in 25 years. The highest chance is 53% (Wagon Wheel Wind and Traverse Wind, Oklahoma).
+- 39% of U.S. wind capacity is in farms with a chance of 10% or more of an EF2+ strike in 25 years (327 of the 1,742 farms). The highest chance is 53% (Wagon Wheel Wind and Traverse Wind, Oklahoma). This is the chance of a whole farm: that at least one EF2+ tornado path covers at least one of its turbines. One turbine's chance is much lower; a large farm (50 MW or more) is typically about 18 times as likely to be struck as one of its turbines.
 - Tornado Alley holds 55% of the capacity and 76% of the expected exposure. The hazard in Dixie Alley is 3.4 times as high, but only 0.2% of the capacity stands there.
 - Oklahoma, Iowa and Kansas hold 23% of the capacity and 58% of the exposure.
 - The share of capacity in farms with a 10% or higher chance of a strike grew from 14% in 2005 to 39% in 2025.
 - 60% of the tornadoes that crossed operating turbines came in March, April or May.
-- Check: 165 turbines were recorded inside EF2+ swaths in 1995-2025; the hazard map expects 177.
+- Check: 165 turbines were recorded inside EF2+ swaths in 1995-2025; the hazard map expects 177. Over 2005-2025, the years in the poster's chart, that is 7.9 recorded and 8.3 expected a year.
 
 **Limits.** The records give a straight line and the maximum width of each path, so the swaths are larger than the real damage. A turbine inside a swath was exposed; the tables do not say that it was damaged.
 

@@ -1520,9 +1520,10 @@ def chart_check(paths, base, numbers, size):
     expected = [float(row["expected_turbines_in_swaths"]) for row in rows]
     ef = int(numbers["min_ef"])
     fig, ax = start_chart(size, f"Turbines inside EF{ef}+ paths, by year", left=0.6, right=0.2, top=0.88)
-    ax.bar(years, recorded, width=0.62, color=CARDINAL, label=f"Recorded ({sum(recorded)})")
+    # the legend gives the average per year of the years shown, so it reads against the axis
+    ax.bar(years, recorded, width=0.62, color=CARDINAL, label=f"Recorded (avg. {sum(recorded) / len(years):.1f}/yr)")
     ax.plot(years, expected, color=GOLD, linewidth=2.6, marker="o", markersize=6.5, markerfacecolor=GOLD,
-            markeredgecolor="white", markeredgewidth=1.1, label=f"Expected ({sum(expected):.0f})")
+            markeredgecolor="white", markeredgewidth=1.1, label=f"Expected (avg. {sum(expected) / len(years):.1f}/yr)")
 
     # name the tornado behind each of the three tallest columns
     state_names = {row[0]: row[1] for row in base["states"][1]}
@@ -1696,16 +1697,22 @@ def picture_simulation(paths, base, numbers, size):
     farms = base["farms"]
     farm = farms[numpy.argmax(farms["P_HORIZON"])]
     radius = numbers.get("smooth_km", SMOOTH_KM) * 1000.0
-    fig, ax = start_map(size, window_around(farm["SHAPE@X"], farm["SHAPE@Y"], 4.2 * radius, size))
-    draw_states(ax, base, face=LAND, edge="white", width=0.8, zorder=1)
     ends = track_ends(paths.fc("tornado_tracks"), strong_tornadoes(numbers))
-    ax.add_collection(LineCollection(ends.reshape(-1, 2, 2), colors=CARDINAL, linewidths=0.7, alpha=0.75, zorder=2))
 
     # the longest track that happened near the farm, and 60 of its random relocations
     middle = (ends[:, :2] + ends[:, 2:]) / 2.0
     length = numpy.hypot(ends[:, 2] - ends[:, 0], ends[:, 3] - ends[:, 1])
     length[numpy.hypot(middle[:, 0] - farm["SHAPE@X"], middle[:, 1] - farm["SHAPE@Y"]) > 0.7 * radius] = 0.0
     chosen = int(numpy.argmax(length))
+
+    # the circle of the moves stands in the right part of the picture, so that the legend in the
+    # upper left corner covers none of it (inch: map meters in one inch on paper)
+    width = 4.8 * radius
+    inch = width / size[0]
+    center_x = middle[chosen][0] + radius - (size[0] / 2.0 - 0.15) * inch
+    fig, ax = start_map(size, window_around(center_x, middle[chosen][1] - 0.075 * inch, width, size))
+    draw_states(ax, base, face=LAND, edge="white", width=0.8, zorder=1)
+    ax.add_collection(LineCollection(ends.reshape(-1, 2, 2), colors=CARDINAL, linewidths=0.7, alpha=0.6, zorder=2))
     rng = numpy.random.default_rng(SEED)
     shift_r = radius * numpy.sqrt(rng.random(60))
     shift_a = 2.0 * math.pi * rng.random(60)
@@ -1718,10 +1725,15 @@ def picture_simulation(paths, base, numbers, size):
     turbines = base["turbines"]
     own = turbines[turbines["PROJECT"] == farm["PROJECT"]]
     ax.scatter(own["SHAPE@X"], own["SHAPE@Y"], s=1.6, color=NAVY, linewidths=0, zorder=6)
+    # every kind of line has its legend entry; the box is opaque, so no line shows through it
     handles = [Line2D([], [], color=INK, linewidth=1.8, label="recorded track"),
                Line2D([], [], color=GOLD, linewidth=1.2, label="moved at random"),
+               Line2D([], [], color=INK, linewidth=0.8, linestyle="dashed", label=f"{radius / 1000:.0f} km move limit"),
+               Line2D([], [], color=CARDINAL, linewidth=0.9, alpha=0.6,
+                      label=f"other EF{numbers['min_ef']:.0f}+ tracks"),
                dot(NAVY, "wind farm", 4.0)]
-    add_legend(ax, handles, None, (0.0, 0.37), text_size=10)
+    legend = add_legend(ax, handles, None, (0.0, 1.0), text_size=10)
+    legend.get_frame().set_alpha(1.0)
     finish_picture(ax, radius / 1000.0)
     return fig
 
